@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#020205">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>REMINDER | Smart Learning</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="mesh-gradient"></div>
+    <canvas id="canvas-confetti" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
+
+    <div class="container">
+        <!-- Onboarding -->
+        <section id="screen-onboarding" class="hidden">
+            <div class="unit-card fade-up" style="margin-top:15vh;text-align:center;padding:clamp(24px,8vw,48px) clamp(16px,5vw,24px);display:block;cursor:default;">
+                <div style="font-size:3.5rem;margin-bottom:20px;">✨</div>
+                <h2 style="font-size:clamp(1.6rem,6vw,2.2rem);font-weight:900;margin-bottom:8px;">Xush Kelibsiz!</h2>
+                <p style="color:var(--text-dim);margin-bottom:24px;font-weight:700;">Ismingizni kiriting:</p>
+                <input type="text" id="onboarding-nick" placeholder="Username..." class="game-input" style="margin-bottom:20px;">
+                <button id="onboarding-start" class="quiz-btn" style="background:var(--accent);font-weight:900;">BOSHLASH</button>
+            </div>
+        </section>
+
+        <!-- HUD -->
+        <div class="user-hud fade-up" id="global-hud">
+            <div class="hud-item">
+                <div class="hud-level-circle" id="user-level-circle" data-level="1" style="--progress:0%"></div>
+                <div style="display:flex;flex-direction:column;">
+                    <span id="user-level" style="font-weight:800;font-size:clamp(0.75rem,2.5vw,0.9rem);">LEVEL 1</span>
+                    <span style="font-size:clamp(0.55rem,2vw,0.65rem);font-weight:700;color:var(--text-muted);text-transform:uppercase;">Experience</span>
+                </div>
+            </div>
+            <div class="streak-pill" id="user-streak">🔥 0</div>
+            <button onclick="openSettings()" style="background:rgba(255,255,255,0.1);border:none;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;font-size:1.1rem;">⚙️</button>
+        </div>
+
+        <header class="fade-up">
+            <p id="greeting-line" class="greeting-text"></p>
+            <h1>REMINDER</h1>
+            <p>Intelligence in Language</p>
+        </header>
+
+        <!-- Units -->
+        <section id="screen-units" class="fade-up">
+            <div class="unit-grid" id="unit-list"></div>
+        </section>
+
+        <!-- Parts -->
+        <section id="screen-parts" class="hidden">
+            <button class="back-btn" onclick="showScreen('units')">← BACK</button>
+            <div class="unit-card" style="margin-bottom:20px;text-align:center;display:block;cursor:default;">
+                <h2 id="parts-unit-name" style="font-size:clamp(1.1rem,4vw,1.5rem);font-weight:800;margin-bottom:6px;">Unit</h2>
+                <p style="color:var(--text-muted);font-size:clamp(0.7rem,2.5vw,0.9rem);">Select a part</p>
+            </div>
+            <div class="unit-grid" id="parts-list"></div>
+        </section>
+
+        <!-- Modes -->
+        <section id="screen-modes" class="hidden">
+            <button class="back-btn" onclick="showScreen('units')">← BACK</button>
+            <div class="unit-card" style="margin-bottom:20px;cursor:default;">
+                <div class="unit-info">
+                    <span class="name" id="selected-unit-name">Unit</span>
+                    <span class="meta" id="selected-unit-count">0 Words</span>
+                </div>
+            </div>
+            <div class="mode-container">
+                <div class="mode-card fade-up" data-mode="flashcard" style="animation-delay:0.1s">
+                    <div class="icon-box">🎴</div>
+                    <h3>Flashcards</h3>
+                    <p class="mode-desc">Ko'rish</p>
+                </div>
+                <div class="mode-card fade-up" data-mode="game" style="animation-delay:0.2s">
+                    <div class="icon-box">✍️</div>
+                    <h3>Practice</h3>
+                    <p class="mode-desc">Yozish</p>
+                </div>
+                <div class="mode-card fade-up" data-mode="test" style="animation-delay:0.3s">
+                    <div class="icon-box">📝</div>
+                    <h3>Speed Test</h3>
+                    <p class="mode-desc">Tanlash</p>
+                </div>
+                <div class="mode-card fade-up" data-mode="match" style="animation-delay:0.4s">
+                    <div class="icon-box">🧩</div>
+                    <h3>Match</h3>
+                    <p class="mode-desc">Juftlash</p>
+                </div>
+                <div class="mode-card fade-up" data-mode="listen" style="animation-delay:0.5s">
+                    <div class="icon-box">🎧</div>
+                    <h3>Listening</h3>
+                    <p class="mode-desc">Eshitish</p>
+                </div>
+                <div class="mode-card fade-up" data-mode="manage" style="animation-delay:0.6s">
+                    <div class="icon-box">⚙️</div>
+                    <h3>Setup</h3>
+                    <p class="mode-desc">Boshqarish</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flashcard -->
+        <section id="screen-flashcard" class="hidden">
+            <button class="back-btn" onclick="showScreen('modes')">← MENU</button>
+            <div class="progress-bar" style="margin-bottom:24px;"><div class="progress-fill" id="flashcard-progress"></div></div>
+            <div class="flashcard-wrapper">
+                <div class="luxury-card" id="flashcard">
+                    <div class="face front">
+                        <span class="type-badge" id="fc-type" style="font-size:clamp(0.6rem,2vw,0.75rem);font-weight:800;color:var(--accent);text-transform:uppercase;margin-bottom:16px;">word</span>
+                        <div class="word" id="fc-uzbek" style="font-size:clamp(1.6rem,6vw,2.4rem);font-weight:800;text-align:center;word-break:break-word;line-height:1.3;">...</div>
+                        <div style="position:absolute;bottom:30px;color:var(--text-muted);font-size:clamp(0.65rem,2vw,0.8rem);font-weight:700;">TAP TO REVEAL</div>
+                    </div>
+                    <div class="face back">
+                        <span class="type-badge" id="fc-type-back" style="font-size:clamp(0.6rem,2vw,0.75rem);font-weight:800;color:var(--accent);text-transform:uppercase;margin-bottom:16px;">word</span>
+                        <div class="word" id="fc-english" style="font-size:clamp(1.8rem,7vw,2.8rem);font-weight:800;color:var(--accent);text-align:center;word-break:break-word;">...</div>
+                        <div class="translation" id="fc-uzbek-back" style="margin-top:10px;font-weight:700;font-size:clamp(0.9rem,3vw,1.2rem);opacity:0.6;">...</div>
+                        <button id="fc-speak" style="margin-top:16px;background:rgba(255,255,255,0.1);border:none;border-radius:50%;width:50px;height:50px;font-size:1.3rem;cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;">🔊</button>
+                    </div>
+                </div>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:30px;">
+                <button class="quiz-btn" id="fc-prev" style="flex:1;background:transparent;">Previous</button>
+                <button class="quiz-btn" id="fc-next" style="flex:2;background:var(--accent);box-shadow:0 10px 30px var(--accent-glow);">Next</button>
+            </div>
+        </section>
+
+        <!-- Practice -->
+        <section id="screen-game" class="hidden">
+            <button class="back-btn" onclick="showScreen('modes')">← EXIT</button>
+            <div class="user-hud" style="margin-bottom:16px;justify-content:space-around;background:transparent;border:none;box-shadow:none;">
+                <div class="hud-item"><span style="font-size:0.65rem;font-weight:800;color:var(--text-muted);display:block;text-align:center;">SCORE</span><b id="game-correct" style="font-size:clamp(1.1rem,4vw,1.4rem);">0</b></div>
+                <div class="hud-item"><span style="font-size:0.65rem;font-weight:800;color:var(--text-muted);display:block;text-align:center;">LEFT</span><b id="game-remaining" style="font-size:clamp(1.1rem,4vw,1.4rem);">0</b></div>
+            </div>
+            <div id="game-card" class="unit-card fade-up" style="padding:clamp(30px,8vw,60px) clamp(16px,5vw,30px);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:clamp(280px,50vh,400px);position:relative;overflow:hidden;">
+                <div style="position:absolute;top:-50px;left:-50px;width:200px;height:200px;background:var(--accent);filter:blur(100px);opacity:0.15;"></div>
+                <button id="game-speak" style="position:absolute;top:16px;right:16px;background:rgba(255,255,255,0.1);border:none;border-radius:50%;width:42px;height:42px;font-size:1.1rem;cursor:pointer;color:#fff;z-index:10;">🔊</button>
+                <h2 id="game-uzbek" style="font-size:clamp(1.6rem,6vw,2.4rem);font-weight:900;margin-bottom:30px;z-index:2;line-height:1.2;word-break:break-word;">Word</h2>
+                <div style="position:relative;width:100%;max-width:320px;z-index:2;">
+                    <input type="text" id="game-input" class="game-input" placeholder="Type here..." autocomplete="off">
+                </div>
+                <div id="game-feedback" class="hidden" style="margin-top:16px;font-weight:800;font-size:clamp(0.9rem,3vw,1.1rem);padding:8px 16px;border-radius:12px;z-index:2;"></div>
+            </div>
+            <button class="quiz-btn" id="game-check" style="background:var(--accent);margin-top:16px;box-shadow:0 10px 40px var(--accent-glow);">CHECK</button>
+        </section>
+
+        <!-- Test -->
+        <section id="screen-test" class="hidden">
+            <button class="back-btn" onclick="showScreen('modes')">← QUIT</button>
+            <div class="progress-bar" style="margin-bottom:20px;"><div class="progress-fill" id="test-progress"></div></div>
+            <div class="unit-card fade-up" style="padding:clamp(24px,6vw,40px) clamp(14px,4vw,20px);text-align:center;min-height:clamp(350px,55vh,500px);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;">
+                <div style="position:absolute;top:-100px;right:-100px;width:300px;height:300px;background:var(--accent);filter:blur(120px);opacity:0.1;"></div>
+                <span style="font-size:clamp(0.65rem,2vw,0.8rem);font-weight:800;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:16px;">Translate this word</span>
+                <h2 id="test-question" style="font-size:clamp(1.4rem,5vw,1.8rem);font-weight:900;margin-bottom:20px;z-index:2;word-break:break-word;line-height:1.3;">Word</h2>
+                <div id="test-options" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(6px,2vw,10px);width:100%;z-index:2;"></div>
+            </div>
+        </section>
+
+        <!-- Match -->
+        <section id="screen-match" class="hidden">
+            <button class="back-btn" onclick="showScreen('modes')">← EXIT</button>
+            <div class="user-hud" style="margin-bottom:16px;justify-content:space-around;background:transparent;border:none;box-shadow:none;">
+                <div class="hud-item"><span style="font-size:0.65rem;font-weight:800;color:var(--text-muted);display:block;text-align:center;">MATCHED</span><b id="match-score" style="font-size:clamp(1.1rem,4vw,1.4rem);">0</b></div>
+                <div class="hud-item"><span style="font-size:0.65rem;font-weight:800;color:var(--text-muted);display:block;text-align:center;">TIMER</span><b id="match-timer" style="font-size:clamp(1.1rem,4vw,1.4rem);color:var(--accent);">0s</b></div>
+            </div>
+            <div id="match-grid" class="match-grid"></div>
+        </section>
+
+        <!-- Listen -->
+        <section id="screen-listen" class="hidden">
+            <button class="back-btn" onclick="showScreen('modes')">← EXIT</button>
+            <div class="progress-bar" style="margin-bottom:20px;"><div class="progress-fill" id="listen-progress"></div></div>
+            <div id="listen-card" class="unit-card fade-up" style="padding:clamp(30px,8vw,60px) clamp(16px,5vw,30px);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:clamp(280px,50vh,400px);position:relative;">
+                <button id="listen-play" style="width:clamp(70px,20vw,90px);height:clamp(70px,20vw,90px);border-radius:50%;background:var(--accent);border:none;font-size:2rem;cursor:pointer;color:#fff;box-shadow:0 10px 30px var(--accent-glow);margin-bottom:24px;transition:0.3s;">🔊</button>
+                <p style="color:var(--text-muted);font-weight:700;font-size:clamp(0.7rem,2.5vw,0.85rem);margin-bottom:20px;">Eshiting va yozing</p>
+                <div style="width:100%;max-width:320px;">
+                    <input type="text" id="listen-input" class="game-input" placeholder="Type what you hear..." autocomplete="off">
+                </div>
+                <div id="listen-feedback" class="hidden" style="margin-top:16px;font-weight:800;font-size:clamp(0.9rem,3vw,1.1rem);padding:8px 16px;border-radius:12px;"></div>
+            </div>
+            <button class="quiz-btn" id="listen-check" style="background:var(--accent);margin-top:16px;box-shadow:0 10px 40px var(--accent-glow);">CHECK</button>
+        </section>
+
+        <!-- Results -->
+        <section id="screen-results" class="hidden">
+            <div class="unit-card" style="text-align:center;display:block;padding:clamp(30px,8vw,60px) clamp(14px,4vw,20px);cursor:default;">
+                <div style="font-size:3.5rem;margin-bottom:16px;">🎖️</div>
+                <h2 style="font-size:clamp(1.6rem,6vw,2.2rem);font-weight:800;margin-bottom:4px;">Ajoyib!</h2>
+                <p style="color:var(--text-muted);font-weight:700;margin-bottom:24px;font-size:clamp(0.8rem,2.5vw,0.95rem);">Mode completed</p>
+                <div id="results-score" style="font-size:clamp(2.5rem,10vw,4rem);font-weight:900;color:var(--accent);margin-bottom:30px;">0%</div>
+                <div id="results-badges" style="margin-bottom:20px;"></div>
+                <button class="quiz-btn" id="results-home" style="background:var(--accent);">Bosh sahifa</button>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section id="screen-achievements" class="hidden">
+            <button class="back-btn" onclick="showScreen('units')">← BACK</button>
+            <div class="unit-card" style="display:block;cursor:default;padding:clamp(20px,5vw,32px);margin-bottom:20px;">
+                <h2 style="font-size:clamp(1.1rem,4vw,1.4rem);font-weight:800;margin-bottom:16px;text-align:center;">🏅 YUTUQLAR</h2>
+                <div id="badges-list" class="badge-grid"></div>
+            </div>
+            <div class="unit-card" style="display:block;cursor:default;padding:clamp(20px,5vw,32px);">
+                <h2 style="font-size:clamp(1rem,3.5vw,1.2rem);font-weight:800;margin-bottom:12px;">📅 Streak Kalendar</h2>
+                <div class="streak-calendar" id="streak-calendar" style="margin-bottom:8px;">
+                    <span class="cal-day-label">Du</span><span class="cal-day-label">Se</span><span class="cal-day-label">Ch</span><span class="cal-day-label">Pa</span><span class="cal-day-label">Ju</span><span class="cal-day-label">Sh</span><span class="cal-day-label">Ya</span>
+                </div>
+                <div class="streak-calendar" id="streak-days"></div>
+            </div>
+        </section>
+
+        <!-- Settings -->
+        <section id="screen-settings" class="hidden">
+            <button class="back-btn" onclick="showScreen('units')">← BACK</button>
+            <div class="unit-card" style="padding:clamp(24px,6vw,40px) clamp(16px,5vw,30px);display:block;cursor:default;">
+                <h2 style="font-size:clamp(1.3rem,4.5vw,1.8rem);font-weight:900;margin-bottom:24px;">SOZLAMALAR</h2>
+                <div style="margin-bottom:24px;">
+                    <label style="display:block;font-size:clamp(0.75rem,2.5vw,0.9rem);font-weight:700;color:var(--text-muted);margin-bottom:10px;">ISMINGIZ</label>
+                    <div style="display:flex;gap:10px;">
+                        <input type="text" id="settings-nick" class="game-input" style="text-align:left;font-size:1rem;padding:14px;" placeholder="Ismingiz...">
+                        <button onclick="saveSettingsName()" class="quiz-btn" style="width:auto;margin:0;background:var(--accent);padding:14px 20px;">✓</button>
+                    </div>
+                </div>
+                <div style="margin-bottom:24px;">
+                    <label style="display:block;font-size:clamp(0.75rem,2.5vw,0.9rem);font-weight:700;color:var(--text-muted);margin-bottom:10px;">🎨 RANGLAR</label>
+                    <div class="theme-grid" id="theme-grid">
+                        <div class="theme-dot active" data-theme="default" onclick="setTheme('default')"></div>
+                        <div class="theme-dot" data-theme="emerald" onclick="setTheme('emerald')"></div>
+                        <div class="theme-dot" data-theme="rose" onclick="setTheme('rose')"></div>
+                        <div class="theme-dot" data-theme="amber" onclick="setTheme('amber')"></div>
+                        <div class="theme-dot" data-theme="cyan" onclick="setTheme('cyan')"></div>
+                    </div>
+                </div>
+                <div style="border-top:1px solid var(--glass-border);padding-top:24px;">
+                    <label style="display:block;font-size:clamp(0.75rem,2.5vw,0.9rem);font-weight:700;color:var(--error);margin-bottom:10px;">XAVFLI HUDUD</label>
+                    <button onclick="resetAllProgress()" class="quiz-btn" style="background:rgba(244,63,94,0.1);color:var(--error);border:1px solid var(--error);">RESET</button>
+                    <p style="font-size:clamp(0.65rem,2vw,0.8rem);color:var(--text-muted);margin-top:8px;">Barcha XP, Level va Yutuqlar o'chadi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Manage -->
+        <section id="screen-manage" class="hidden">
+            <button class="back-btn" onclick="showScreen('units')">← BACK</button>
+            <div class="unit-card fade-up" style="margin-bottom:20px;cursor:default;display:block;">
+                <span style="font-size:clamp(0.65rem,2vw,0.75rem);font-weight:800;color:var(--accent);text-transform:uppercase;margin-bottom:10px;display:block;">Bitta so'z qo'shish</span>
+                <div style="display:flex;gap:10px;">
+                    <input type="text" id="custom-word-input" placeholder="English - Uzbek" style="flex:1;background:rgba(0,0,0,0.2);border:1px solid var(--glass-border);padding:14px;border-radius:14px;color:#fff;outline:none;font-size:16px;">
+                    <button id="add-word-btn" style="width:50px;height:50px;background:var(--accent);border:none;border-radius:14px;color:#fff;font-size:1.4rem;cursor:pointer;">+</button>
+                </div>
+            </div>
+            <div class="unit-card fade-up" style="display:block;cursor:default;margin-bottom:24px;border-color:var(--accent);">
+                <h2 style="font-size:clamp(0.95rem,3.5vw,1.2rem);font-weight:800;margin-bottom:10px;color:var(--accent);">ADD NEW UNIT</h2>
+                <p style="font-size:clamp(0.6rem,2vw,0.75rem);color:var(--text-muted);margin-bottom:12px;font-weight:700;">Har bir qatorda: <b>English - Uzbek</b></p>
+                <input type="text" id="import-unit-name" placeholder="Unit nomi..." style="width:100%;background:rgba(0,0,0,0.2);border:1px solid var(--glass-border);padding:12px;border-radius:12px;color:#fff;margin-bottom:10px;outline:none;font-size:16px;">
+                <textarea id="import-text" placeholder="apple - olma&#10;banana - banan&#10;..." style="width:100%;height:100px;background:rgba(0,0,0,0.2);border:1px solid var(--glass-border);padding:12px;border-radius:12px;color:#fff;outline:none;font-size:14px;resize:none;margin-bottom:12px;"></textarea>
+                <button onclick="bulkImport()" class="quiz-btn" style="background:var(--accent);font-weight:900;">YARATISH</button>
+            </div>
+            <h2 style="font-size:clamp(1rem,3.5vw,1.4rem);font-weight:800;margin-bottom:12px;">MY UNITS</h2>
+            <div id="manage-word-list" style="display:grid;gap:10px;"></div>
+        </section>
+
+        <!-- Ranks -->
+        <section id="screen-ranks" class="hidden">
+            <button class="back-btn" onclick="showScreen('units')">← BACK</button>
+            <div class="unit-card" style="display:block;cursor:default;padding:clamp(20px,5vw,32px);">
+                <h2 style="font-size:clamp(1.1rem,4vw,1.4rem);font-weight:800;margin-bottom:20px;text-align:center;">🏆 LEADERBOARD</h2>
+                <div id="ranks-list" style="display:grid;gap:12px;"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-item active" id="nav-home" onclick="showScreen('units');updateNavActive(this);">
+            <span>🏠</span> Asosiy
+        </div>
+        <div class="nav-item" id="nav-badges" onclick="showScreen('achievements');renderBadges();renderStreakCalendar();updateNavActive(this);">
+            <span>🏅</span> Yutuq
+        </div>
+        <div class="nav-item" id="nav-library" onclick="showScreen('manage');renderManageList();updateNavActive(this);">
+            <span>📚</span> Kutub
+        </div>
+        <div class="nav-item" id="nav-ranks" onclick="showScreen('ranks');updateRanksXP();updateNavActive(this);">
+            <span>🏆</span> Rank
+        </div>
+    </nav>
+
+    <script src="sounds.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
