@@ -135,6 +135,8 @@ const finish=()=>{
   document.getElementById('results-score').innerText=`${f}%`;
   if(f>=80){if(window.SFX)SFX.levelUp();if(window.confetti)confetti({particleCount:150,spread:70});}
   showScreen('results');
+  // Background sync to leaderboard
+  updateRanksXP(true); 
 };
 
 // --- Game Modes ---
@@ -296,6 +298,65 @@ const showLvlUp=()=>{
 };
 
 // --- Initialization ---
+// --- Online Leaderboard (GetPantry.cloud) ---
+const PANTRY_ID = "61d76378-b64e-4f35-9781-8178a9c27734"; // Shared Pantry for this app
+
+const updateRanksXP = async (isBackground = false) => {
+  const list = document.getElementById('ranks-list');
+  if(!list) return;
+  if(!isBackground) list.innerHTML = '<div style="text-align:center;padding:20px;opacity:0.6;">Yuklanmoqda...</div>';
+  
+  try {
+    // 1. Send current user's data
+    if(stats.nick) {
+      await fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/${stats.nick}`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ xp: stats.xp + (stats.level * 1000), level: stats.level, nick: stats.nick })
+      });
+    }
+
+    // 2. Get all players from Pantry (This is a workaround as Pantry doesn't list all baskets easily)
+    // We'll use a master basket to track all player names
+    const masterRes = await fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/MASTER_LEADERBOARD`);
+    let masterData = { players: [] };
+    if(masterRes.ok) masterData = await masterRes.json();
+
+    if(stats.nick && !masterData.players.includes(stats.nick)) {
+      masterData.players.push(stats.nick);
+      await fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/MASTER_LEADERBOARD`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(masterData)
+      });
+    }
+
+    // 3. Fetch each player's data and render
+    const results = await Promise.all(masterData.players.map(p => 
+      fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/${p}`).then(r => r.json())
+    ));
+
+    const sorted = results.sort((a, b) => b.xp - a.xp).slice(0, 10);
+    list.innerHTML = sorted.map((p, i) => `
+      <div class="unit-card fade-up" style="padding:16px 20px; ${p.nick===stats.nick?'border-color:var(--accent);':''}">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <b style="font-size:1.2rem;opacity:0.5;width:24px;">${i+1}</b>
+          <div style="flex:1;">
+            <div style="font-weight:800;font-size:1rem;">${p.nick}</div>
+            <div style="font-size:0.7rem;color:var(--text-muted);font-weight:700;">LEVEL ${p.level}</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-weight:900;color:var(--accent);">${p.xp} XP</div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+  } catch (err) {
+    list.innerHTML = '<div style="text-align:center;padding:20px;color:var(--error);">Onlayn bog\'lanishda xato.</div>';
+  }
+};
+
 const init=()=>{
   let today=new Date().toDateString();
   if(stats.lastDate!==today){
@@ -331,3 +392,4 @@ function bulkImport(){
   });
   if(w.length){customUnits.push({name:"🌟 "+n,words:w});localStorage.setItem('my_custom_units',JSON.stringify(customUnits));parseData();renderUnits();alert("Tayyor!");}
 }
+
