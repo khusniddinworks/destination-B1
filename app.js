@@ -307,8 +307,8 @@ const updateRanksXP = async (isBackground = false) => {
   if(!isBackground) list.innerHTML = '<div style="text-align:center;padding:20px;opacity:0.6;">Yuklanmoqda...</div>';
   
   try {
-    // 1. Send current user's data
-    if(stats.nick) {
+    // 1. Faqat to'g'ri nick bo'lsa bazaga yozamiz
+    if(stats.nick && stats.nick !== 'undefined' && stats.nick.trim() !== '') {
       await fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/${stats.nick}`, {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
@@ -316,44 +316,68 @@ const updateRanksXP = async (isBackground = false) => {
       });
     }
 
-    // 2. Get all players from Pantry (This is a workaround as Pantry doesn't list all baskets easily)
-    // We'll use a master basket to track all player names
+    // 2. Master ro'yxatni olamiz
     const masterRes = await fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/MASTER_LEADERBOARD`);
     let masterData = { players: [] };
     if(masterRes.ok) masterData = await masterRes.json();
 
-    if(stats.nick && !masterData.players.includes(stats.nick)) {
-      masterData.players.push(stats.nick);
+    // 3. Bazadagi noto'g'ri yozuvlarni tozalaymiz
+    const cleanPlayers = (masterData.players || []).filter(p => 
+      p && p !== 'undefined' && p !== 'null' && p.trim() !== ''
+    );
+    let needsUpdate = cleanPlayers.length !== masterData.players.length;
+
+    // 4. Yangi foydalanuvchini qo'shamiz
+    if(stats.nick && stats.nick !== 'undefined' && !cleanPlayers.includes(stats.nick)) {
+      cleanPlayers.push(stats.nick);
+      needsUpdate = true;
+    }
+
+    // 5. Tozalangan ro'yxatni saqlaymiz
+    if(needsUpdate) {
       await fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/MASTER_LEADERBOARD`, {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify(masterData)
+        body: JSON.stringify({ players: cleanPlayers })
       });
     }
 
-    // 3. Fetch each player's data and render
-    const results = await Promise.all(masterData.players.map(p => 
-      fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/${p}`).then(r => r.json())
+    // 6. Har bir o'yinchining ma'lumotini olamiz
+    const results = await Promise.all(cleanPlayers.map(p => 
+      fetch(`https://getpantry.cloud/apiv1/pantry/${PANTRY_ID}/basket/${p}`)
+        .then(r => r.ok ? r.json() : null)
+        .catch(() => null)
     ));
 
-    const sorted = results.sort((a, b) => b.xp - a.xp).slice(0, 10);
+    // 7. Faqat to'g'ri ma'lumotlarni ko'rsatamiz
+    const validPlayers = results.filter(p => 
+      p && typeof p.nick === 'string' && p.nick !== 'undefined' && typeof p.xp === 'number'
+    );
+    const sorted = validPlayers.sort((a, b) => b.xp - a.xp).slice(0, 15);
+
+    if(sorted.length === 0) {
+      list.innerHTML = '<div style="text-align:center;padding:30px;opacity:0.5;">Hozircha hech kim yo\'q.<br><small>O\'yin o\'ynab natijangizni ro\'yxatga kiring!</small></div>';
+      return;
+    }
+
     list.innerHTML = sorted.map((p, i) => `
-      <div class="unit-card fade-up" style="padding:16px 20px; ${p.nick===stats.nick?'border-color:var(--accent);':''}">
+      <div class="unit-card fade-up" style="padding:16px 20px;${p.nick===stats.nick?'border-color:var(--accent);background:rgba(99,102,241,0.08);':''}">
         <div style="display:flex;align-items:center;gap:15px;">
-          <b style="font-size:1.2rem;opacity:0.5;width:24px;">${i+1}</b>
-          <div style="flex:1;">
-            <div style="font-weight:800;font-size:1rem;">${p.nick}</div>
-            <div style="font-size:0.7rem;color:var(--text-muted);font-weight:700;">LEVEL ${p.level}</div>
+          <b style="font-size:1.1rem;opacity:0.5;width:26px;text-align:center;">${i===0?'🥇':i===1?'🥈':i===2?'🥉':i+1}</b>
+          <div style="flex:1;overflow:hidden;">
+            <div style="font-weight:800;font-size:1rem;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;">${p.nick}${p.nick===stats.nick?' 👈':''}</div>
+            <div style="font-size:0.65rem;color:var(--text-muted);font-weight:700;">LEVEL ${p.level||1}</div>
           </div>
-          <div style="text-align:right;">
-            <div style="font-weight:900;color:var(--accent);">${p.xp} XP</div>
+          <div style="text-align:right;flex-shrink:0;">
+            <div style="font-weight:900;color:var(--accent);font-size:1.1rem;">${p.xp}<span style="font-size:0.65rem;opacity:0.7;"> XP</span></div>
           </div>
         </div>
       </div>
     `).join('');
 
   } catch (err) {
-    list.innerHTML = '<div style="text-align:center;padding:20px;color:var(--error);">Onlayn bog\'lanishda xato.</div>';
+    console.error("Leaderboard error:", err);
+    if(!isBackground) list.innerHTML = '<div style="text-align:center;padding:20px;opacity:0.5;font-size:0.85rem;">Internetga ulanishda xato yuz berdi.</div>';
   }
 };
 
