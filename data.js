@@ -1,1199 +1,751 @@
 const RAW_DATA = `
-Destination B1 - Inglizcha-O'zbekcha Lug'at
+Solutions - Inglizcha-O'zbekcha Lug'at
 
 
-Unit 3: Funandgames - vaqtichog'likvao'yinlar
-    Beat – yutmoq / mag'lub qilmoq
-    Board game – taxtali o'yin
-    Captain – kapitan
-    Challenge – da'vat etmoq
-    Champion – chempion
-    Cheat – aldamoq
-    Classical music – klassikmusiqa
-    Club – klub
-    Coach – murabbiy
-    Competition – musobaqa
-    Concert – konsert
-    Defeat – mağlub qilmoq
-    Entertaining – ko'ngilochar
-    Folk music – xalqgo'shig'i
-    Group – guruh
-    Gym – zal
-    Have fun – yayramoq
-    Interest – qiziqmoq / qiziqish
-    Member – a'zo
-    Opponent – raqib
-    Organise – tashkil lashtirmoq
-    Pleasure – rohat
-    Referee – sudya / hakam
-    Rhythm – ritm
-    Risk – tavakkal qilmoq
-    Score – natijakorsatmoq / natija
-    Support – qo'llab-quvatlamoq
-    Team – jamoa
-    Train – shug'ullanmoq
-    Video game – videoo'yin
-    Carryon – davom etmoq
-    Eatout – restorandaovqatlanmoq
-    Giveup – to'xtatmoq
-    Joinin – qo'shilmoq
-    Sendoff – chetlatmoq(masalan / futboldao'yinchinichetlatmoq)
-    Takeup – boshlamoq(masalan / hobby yoki birorsportniboshlamoq)
-    Turndown – pasaytirmoq(ovozni)
-    Turnup – ko'tarmoq(ovozni)
-    Foralongtime – ko'pvaqtdanberi
-    Forfun – ko'ngilxushlik uchun
-    Inthemiddle(of) – ...ningo'rtasida
-    Intime(for) – ... uchun vaqtida
-    Oncd/dvd/video – CD/DVD/videoda
-    Onstage – sahnada
-    Act – harakat qilmoq
-    Action – harakat
-    (in)active – (no)faol
-    Actor – aktyor
-    Athlete – atlet
-    Athletic – atletik
-    Athletics – atletika
-    Child – bola
-    Children – bolalar
-    Childhood – bolalik
-    Collect – yig'moq
-    Collection – kolleksiya
-    Collector – yig'uvchi
-    Entertain – ko'ngilxushlik qilmoq
-    Entertainment – ko'ngilxushlik
-    Hero – qahramon
-    Heroic – qahramonlarcha
-    Heroine – qahramonayol
-    Music – musiqa
-    Musical – musiqiy
-    Musician – musiqachi
-    Play – o'ynamoq
-    Player – o'yinchi
-    Playful – o'yinqaroq
-    Sail – suzmoq
-    Sailing – suzish / dengizsafari
-    Sailor – dengizchi
-    Sing – kuylamoq
-    Sang – singfe'liningo'tganzamonshakli
-    Sung – singfe'liningpastparticipleshakli
-    Song – kuy
-    Singer – kuylovchi / qo'shiqchi
-    Singing – kuylash
-    Bored with – ...danzerikkan
-    Crazy about – ...ningashaddiymuhlisi
-    Good at – ...dayaxshi
-    Interestedin – ...gaqiziqmoq
-    Keen on – ...gaqiziqmoq
-    Popular with – ... bilan mashhur
-    Feel like – xohlamoq
-    Listen to – tinglamoq
-    Take part in – qatnashmoq
-    A book (by sb) about – ... haqida kitob
-    A fan of – ...ningmuhlisi
-    A game against – ...gaqarshio'yin
-
-Unit 6: Learninganddoing - o'rganishvabajarish
-    Achieve – erishmoq
-    Brain – miya
-    Clever – aqlli
-    Concentrate – fikrnijamlamoq
-    Consider – debhisoblamoq
-    Course – kurs
-    Degree – daraja
-    Experience – tajriba qilmoq  / tajriba
-    Expert – ekspert / o'zishiniustasi
-    Fail – muvaffaqiyatsizlikkauchramoq
-    Guess – tahmin qilmoq  / tahmin
-    Hesitate – ikkilanmoq
-    Instruction – qo'llanma
-    Makeprogress – yuksalmoq
-    Makesure – ishonch hosil qilmoq
-    Mark – baholamoq / baho
-    Mental – aqliy
-    Pass – imtihondano'tmoq
-    Qualification – tajriba / malaka
-    Remind – eslatmoq
-    Report – hisob bermoq  / hisobot
-    Revise – qaytadanko'rib chiqmoq
-    Search – qidirmoq
-    Skill – mahorat
-    Smart – aqlli
-    Subject – fan
-    Take an exam – imtihontopshirmoq
-    Talented – talantli
-    Term – termin
-    Wonder – hayratlanmoq
-    Crossout – biroryozilganyozuvnio'chirmoq
-    Lookup – qidirmoq(asosan / lug'atdanso'zqidirmoq)
-    Pointout – ta'kidlamoq
-    Readout – ovozchiqaribo'qimoq
-    Ripup – yirtmoq
-    Rubout – o'chirmoq(o'chirg'ich bilan )
-    Turnover – o'girmoq
-    Writedown – yozmoq
-    Byheart – yurakdan
-    Forinstance – masalan
-    Inconclusion – xulosada
-    Infact – aslida
-    Infavour(of) – qo'llamoq
-    Ingeneral – umumanolganda
-    Begin – boshlamoq
-    Began – beginfe'liningo'tganzamonshaklibegun-beginfe'lining pastparticipleshakli
-    Begnner – boshlovchi
-    Beginning – boshlanish
-    Brave – jasur
-    Bravery – jasurlik
-    Correct – to'g'ri
-    Correction – to'g'rilik
-    Incorrect – noto'g'ri
-    Divide – bo'lmoq  / taqsimlamoq
-    Division – taqsimlash
-    Educate – ta'lim bermoq
-    Education – ta'lim
-    Instruct – ko'rsatma bermoq
-    Instruction – ko'rsatma
-    Instructor – intruktor
-    Memory – xotira
-    Memorise – yodlamoq
-    Memorial – haykal / yodgorlik
-    Refer – ma'lumot bermoq
-    Reference – ma'lumotnoma
-    Silent – tinch
-    Silence – tinchlik
-    Silently – tinchholatda
-    Simple – sodda
-    Simplify – soddalashtirmoq
-    Simplicity – soddalik
-    Capableof – ...gaqobiliyatli
-    Talentedat – ...datalantli
-    Cheatat/in – ...daaldamoq
-    Confusesth with – ... bilan chalkashtirmoq
-    Continue with – ... bilan davom etmoq
-    Cope with – uddalamoq
-    Help(sb)with – ... bilan yordam bermoq
-    Know about – ... haqida bilmoq
-    Learn about – ... haqida o'rganmoq
-    Succeedin – ...damuvaffaqiyatqozonmoq
-    Anopinionabout/of – ... haqida fikr
-    Aquestion about – ... haqida savol
-
-Unit 9: Comingandgoing - kelishvaborish
-    Abroad – chetel
-    Accommodation – turarjoy
-    Book – kitob / (fe'lbo'libkelgandabuyurtma qilmoq )
-    Break – sindirmoq / (otbo'libkelgandatannaffus)
-    Cancel – bekor qilmoq
-    Catch – tutmoq
-    Coach – turistikavtobus
-    Convenient – qulay
-    Crash – avariya
-    Crowded – tiqilinch
-    Cruise – kattakema
-    Delay – kechiktirmoq
-    Destination – manzil
-    Ferry – solsimonkattakema
-    Flight – uchish
-    Foreign – chetellik
-    Harbour – bandargoh
-    Journey – sayohat
-    Luggage – bagaj / yuk
-    Nearby – yaqinida
-    Pack – joylamoq
-    Passport – pasport
-    Platform – platforma
-    Publictransport – jamoattransporti
-    Reach – yetib olmoq
-    Resort – kurort
-    Souvenir – suviner
-    Traffic – tiqilinch(moshinalarganisbatan)
-    Trip – sayohat
-    Vehicle – transport
-    Getin(to) – mashinagaminmoq
-    Getoff – avtobus / poyezddantushmoq
-    Geton(to) – avtobus/poyezdga chiqmoq
-    Getout(of) – mashinadantushmoq / binodan/xonadan chiqmoq
-    Goaway – birorjoynitashlabk etmoq yoki odamni
-    Goback(to) – ortgaq aytmoq
-    Setoff – sayohatniboshlamoq
-    Takeoff – yerdanko'tarilmoq(samalyotganisbatan)
-    Byair/sea/bus/car – havo/dengiz/avtobus/moshina orqali
-    Onboard – qayiqda
-    Onfoot – piyoda
-    Onholiday – ta'tilda
-    Onschedule – jadvalda
-    Onthecoast – qirg'oqda
-    Attract – maftun qilmoq
-    Attractive – maftunkor
-    Attraction – o'zigajalbqilishlik
-    Back – orqa
-    Backwards – orqaga
-    Choose – tanlamoq
-    Choice – tanlov
-    Comfort – qulaylik
-    Comfortable – qulay
-    Uncomfortable – noqulay
-    Depart – jo'nabk etmoq
-    Departure – jo'nash
-    Direct – yo'lko'rsatmoq
-    Direction – yo'nalish
-    Drive – haydamoq
-    Drove – drivefe'liningo'tganzamonshakli
-    Drown – drivefe'liningpastparticipleshakli
-    Driver – haydovchi
-    Fly – uchmoq
-    Flew – flyfe'liningo'tganzamonshakli
-    Flown – flyfe'liningpastparticipleshakli
-    Flight – uchish
-    Travel – sayohattraveller-sayohatchi
-    Visit – tashrifbuyurmoq
-    Visitor – tashrifbuyuruvch
-    Closeto – ...gayaqin
-    Famous for – ... bilan mashxur
-    Far from – ...danuzoq
-    Late for – ... uchun kechikmoq
-    Suitable for – uchun mos
-    Arriveat – ...gayetibkelmoq(asosanaeroportga)
-    Arrivein – ...gayetibkelmoq(asosan / shahar/davlatlarga)
-    Asksb about – ...kimdur haqida so'ramoq
-    Ask for – so'ramoq
-    Lookat – ...gaqaramoq
-    Prepare for – ... uchun tayyorlanmoq
-    Providesb with – kimnidur... bilan taminlamoq
-    Wait for – ... uchun kutmoq
-
-Unit 12: Friendsandrelations - do'stlarvaaloqalar
-    Apologise – kechrimso'ramoq
-    Boyfriend – do'st / oshna
-    Close – yopmoq / (sifatbo'libkelganda-yaqin)
-    Confident – oziganishongan
-    Cool – zo'r
-    Couple – juft
-    Decorate – bezatmoq
-    Defend – himoya qilmoq
-    Divorced – ajrashgan
-    Flat – yassi
-    Generous – sahiy
-    Girlfriend – do'st / dugona
-    Grateful – minnatdor
-    Guest – mehmon
-    Independent – mustaqil
-    Introduce – tanishtirmoq
-    Loving – suyukli
-    Loyal – vafodor
-    Mood – kayfiyat
-    Neighborhood – mahalla
-    Ordinary – oddiy
-    Patient – sabrli
-    Private – shaxsiy
-    Recognise – tanimoq
-    Relation – aloqa
-    Rent – ijaraga olmoq
-    Respect – hurmat / hurmat qilmoq
-    Single – yakka / bo'ydo'q
-    Stranger – notanish
-    Trust – ishonmoq
-    Bringup – voyagayetkazmoq
-    Fallout with – urushmoq
-    Geton with – yaxshikelishmoq
-    Goout with – ... bilan do'st
-    Growup – o'smoq(katta bo'lmoq )
-    Letdown – ko'ngilniqoldirmoq
-    Splitup – ajrashmoq / munosabatlarningtugashi
-    Byyourself – o'zitomonidan
-    Incommon with – ... bilan o'xshashtomoni bo'lmoq
-    Incontact with – ... bilan aloqaga chiqmoq
-    Inlove with – ... bilan sevgimunosabatida
-    Onpurpose – ataylab
-    Onyourown – o'zitomonidan
-    Able – qila olmoq
-    Ability – qobiliyat
-    Disabled – nogiron / majruh
-    Unable – imkoniyatsiz
-    Admire – zavqlanmoq
-    Admiration – zavq
-    Care – e'tiborBermoq
-    Careful – e'tiborli
-    Careless – e'tiborsiz
-    Confident – o'zigaishongan
-    Confidence – o'zigaishonch
-    Forgive – kechirmoq
-    Forgiveness – kechrish
-    Honest – halol / vijdonli
-    Dishonest – vijdonsiz
-    Honesty – vijdon
-    Introduce – tanishtirmoq
-    Introduction – kirish
-    Lie – yolg'ongapirmoq
-    Liar – yolg'onchi
-    Person – odam
-    Personality – shaxsiyat
-    Personal – shaxsiy
-    Relate – munosabat qilmoq
-    Relative – qarindosh
-    Relation – aloqa
-    Relationship – munosabat
-    Fond of – ...ningIshqibozi
-    Jealousof – ...nirashk qilmoq
-    Kindto – ...gamehribon
-    Marriedto – ...gauylangan yoki turmushgachiqan
-    Proud of – ...danfahrlanmoq
-    Admiresb for – kimnidir... uchun qadrlamoq
-    Apologise(tosb)for – kimdirdan... uchun kechirimso'ramoq
-    Argue(withsb)about – kimdir bilan ... haqida tortishmoq
-    Care about – ... haqida qayg'urmoq
-    Chat(tosb)about – kimdir bilan ... haqida suhbat qilmoq
-    Anargument(withsb)about – kimdir bilan ... haqida bahs
-    Relationship with – ... bilan munosabat
-
-Unit 15: Buyingandselling - sotibolishvasotish
-    Advertisement – reklama
-    Afford – qurbiy etmoq
-    Bargain – savdolashmoq
-    Brand – brend
-    Catalogue – katalog
-    Change – o'zgartirmoq(otbo'libkelgandamaydapul)
-    Coin – tanga
-    Cost – narxganisbatanturmoq
-    Customer – xaridor
-    Debt – qarz
-    Demand – talab qilmoq
-    Export – eksport qilmoq
-    Fee – kontrakt
-    Fortune – boylik
-    Import – import qilmoq
-    Invest – pulkiritmoq
-    Obtain – erishmoq
-    Owe – qarz bo'lmoq
-    Own – ega bo'lmoq
-    Profit – foyda
-    Property – mol-mulk
-    Purchase – sotib olmoq
-    Receipt – kvinatsiya
-    Require – talab qilmoq
-    Sale – skidka
-    Save – saqlamoq
-    Select – tanlamoq
-    Supply – ta'minlamoq
-    Variety – turli-tuman
-    Waste – isrof qilmoq
-    Addup – jaminitopmoq
-    Comeback – qaytibkelmoq
-    Hiveaway – beribyubormoq(bepul)
-    Hurryup – shoshilmoq
-    Payback – pulniqaytarmoq
-    Saveup for – bironbirmaqsaddapulto'plamoq
-    Takeback – olganjoyigaqoyibqo'ymoq
-    Takedown – pastgaqo'ymoq
-    Bycreditcard/cheque – kreditkarta/chek orqali
-    Forrent – ijara uchun
-    Forsale – skidkada
-    Incash – naqdpulda
-    Indebt – qarzda
-    Ingood/badcondition – yaxshi/yomonholatda
-    Add – qo'shmoq
-    Addition – qo'shimcha
-    Afford – qurbiy etmoq
-    Affordable – sotibolsabo'ladigan
-    Compare – solishtirmoq
-    Comparison – taqqoslash
-    Decide – qaror qilmoq
-    Decision – qaror
-    Expense – harajat
-    Expensive – qimmat
-    Judge – muhokama qilmoq
-    Judgement – hukm
-    Serve – xizmat qilmoq
-    Service – xizmat
-    Servant – xizmatkor
-    True – rost
-    Truth – haqiqat
-    Untrue – noto'g'ri
-    Truthful – rostgo'y
-    Use – foydalanmoq
-    Useful – foydali
-    Useless – foydasiz
-    Value – qadr-qimmat
-    Valuable – qimmatli
-    Wrong about – haqida noto'g'rifikrda bo'lmoq
-    Belongto – ...gategishli bo'lmoq
-    Borrowsth from – ...dannimanidurolibturmoq
-    Buysth from – ...dannimanidursotib olmoq
-    Choose between – ...bittasinitanlamoq
-    Comparesth with – bironnarsani... bilan solishtirmoq
-    Decideon – ... haqida qarorqabul qilmoq
-    Lendsthto – bironnarsani...gaberibturmoq
-    Spendsthon – nimadurustidavaqtsarflamoq noun
-    Anadvertisement for – ... uchun reklama
-
-Unit 18: Inventionsanddiscoveries - ixtirovakashfiyotlar
-    Artificial – sun'iy
-    Automatic – avtomatik
-    Complicated – qiyin
-    Decrease – kamaymoq
-    Digital – raqamli
-    Discover – kashf qilmoq
-    Effect – natija
-    Equipment – jihoz
-    Estimate – qadrlamoq
-    Exact – aniq
-    Experiment – tajriba
-    Gadget – uskuna
-    Hardware – kompyutezjihozi
-    Invent – ixtiro qilmoq
-    Involve – ichiga olmoq
-    Laboratory – laboratoriya
-    Lack – kam bo'lmoq
-    Laptop – kichikkompyuter
-    Maximum – engyuqoridaraja
-    Minimum – engpastdaraja
-    Operate – boshqarmoq
-    Plastic – plastik
-    Program – programma
-    Research – tadqiqot
-    Run – yugurmoq2.birorbiznesniyurgazmoq
-    Screen – ekran
-    Software – ma'lumvazifanibajaruvchikompyuterdaishlatiladigan programma
-    Sudden – to'satdan
-    Technology – texnologiya
-    Unique – antiqa
-    Breakdown – buzilmoq
-    Comeacross – duchkelmoq
-    Findout – bilmoq
-    Makeup – bahonato'qimoq
-    Pulloff – uribsindirmoq
-    Throwaway – uloqtirmoq / tashlamoq
-    Turnoff – o'chirmoq
-    Turnon – yoqmoq
-    Atlast – oxiri / vanihoyat
-    Bychance – to'satdan
-    Inmyopinion – fikrimcha
-    Intheend – oxirida
-    Inthefuture – kelajakda
-    Outoforder – ishdanchiqqan
-    Boil – qaynamoq
-    Boiler – qaynatgich
-    Boiling – qaynash
-    Chemist – kimyogar
-    Chemical – kimyoviy
-    Chemistry – kimyo
-    Conclude – xulosa qilmoq
-    Conclusion – xulosa
-    Examine – imtihon qilmoq
-    Exam(ination) – imtihon
-    Examiner – imtihonoluvchi
-    Fascinate – jalb qilmoq
-    Fascination – jalbqilish
-    Fascinating – jalbqiladigan
-    History – tarix
-    Historic – tarixiy
-    Historian – tarixchi
-    Identical – o'xshash
-    Identically – o'xshashtarzda
-    Long – uzun
-    Length – uzunlik
-    Measure – o'lchamoq
-    Measurement – o'lchov
-    Science – fan
-    Scientist – olim
-    Differentfrom/to – ...danboshqacha
-    Fullof – ...gato'la
-    Beginsth with – bironnarsan... bilan boshlamoq
-    Connectsthto/with – bironnarsani...gaulamoq
-    Disconnectsth from – bironnarsani...danuzmoq
-    Fillsth with – bironnarsani... bilan to'ldirmoq
-    Resultin – natijasi
-    Adifference between – ...o'rtasidagifarq
-    Anidea about – ... haqida fikr
-    Anumberof – birqancha
-    Areason for – ... uchun sabab
-    Atypeof – ...ningturi
-
-Unit 21: Sendingandreceiving - jo'natishvaqabulqilish
-    Accent – aksent
-    Announcement – e'lon
-    Broadcast – radioeshittirish
-    Channel – kanal
-    Clear – toza / tushunarli
-    Click – bosmoq
-    Contact – aloqa qilmoq
-    File – fayl
-    Formal – rasmiy
-    Image – surat
-    Informal – norasmiy
-    Internet – internet
-    Interrupt – halal bermoq
-    Link – silka
-    Media – media
-    Online – onlayn
-    Pause – to'xtatmoq
-    Persuade – ko'ndirmoq / ishontirmoq
-    Pronounce – talaffuz qilmoq
-    Publish – bosibchiqarmoq
-    Report – sharhlamoq
-    Request – so'rov
-    Ring – jiringlamoq
-    Signal – signal
-    Swear – qasamichmoq / so'kinmoq
-    Type – yozmoq(klaviaturada)
-    Viewer – tomoshabin
-    Website – vebsayt
-    Whisper – pichirlamoq
-    Callback – qaytaqo'ng'iroq qilmoq
-    Comeout – nashr qilmoq
-    Cutoff – uzilibq olmoq
-    Fillin – to'ldirmoq
-    Hangup – telefonniqo'ymoq
-    Logoff – internetdanuzilmoq
-    Logon(to) – internetgaulanmoq
-    Printout – printerdanchiqarmoq
-    Byemail/phone/letter – email/telefon/xat orqali
-    Ontheinternet – internetda
-    Onthenews – yangliklarda
-    Onthephone – telefonda
-    Ontheradio – radioda
-    Ontv – televizorda
-    Certain – aniq
-    Certainly – shubhasiz
-    Certainty – aniqnarsa
-    Communicate – aloqa qilmoq
-    Communication – aloqa
-    Connect – ulanmoq
-    Connection – ulanish
-    Disconnect – uzilmoq
-    Deliver – yetkazib bermoq
-    Delivery – yetkazibberish
-    Express – ifodalamoq
-    Expression – ifoda
-    Expressive – ifodali
-    Inform – ma'lumot bermoq
-    Informative – informatsion
-    Information – ma'lumot
-    Predict – oldindan aytmoq
-    Prediction – bashorat
-    Predictable – kutilayotgan
-    Secret – sir
-    Secretly – sirli
-    Secrecy – maxfiylik / sirlilik
-    Speak – gapirmoq
-    Speech – nutq
-    Speaker – notiq
-    Translate – tarjima qilmoq
-    Translation – tarjima
-    Translator – tarjimon
-    Commenton – ...gaizohbildirmoq
-    Communicate with – ... bilan bog'lanmoq
-    Glanceat – ...ganazartashlamoq
-    Receivesth from – ...dannimanidurqabul qilmoq
-    Replyto – ...gajavob bermoq
-    Sendsthtosmb – kimgadurnimanidurjo'natmoq
-    Talk about – ... haqida gaplashmoq
-    Tellsb about – kimgadur... haqida aytmoq
-    Translate into – ...gatarjima qilmoq
-    Write about – ... haqida yozmoq
-    Information about – ... haqida ma'lumot
-    Aletter about – ... haqida xat
-
-Unit 24: Peopleanddailylife - odamlarvaodatiyhayot
-    Admit – tan olmoq
-    Arrest – hibsga olmoq
-    Charity – xayriya
-    Commit – sodir etmoq
-    Community – jamoa
-    Court – sud
-    Criminal – qotil
-    Culture – madaniyat
-    Familiar – tanish
-    Government – hukumat
-    Habit – odat
-    Identitycard – Idkarta
-    Illegal – noqonuniy
-    Politics – siyosat
-    Population – aholi
-    Prison – qamoq
-    Protest – norozi bo'lmoq
-    Resident – yashovchi
-    Responsible – ma'suliyatli
-    Rob – o'g'irlik qilmoq
-    Routine – kundalikishlar
-    Schedule – jadval
-    Situation – vaziyat
-    Social – ijtimoiy
-    Society – jamiyat
-    Steal – o'g'irlamoq
-    Tradition – an'ana
-    Typical – odatiy
-    Vote – ovoz bermoq
-    Youthclub – yoshlarklubi
-    Breakin(to) – bostiribkirmoq
-    Catchup(with) – birordarajagaerishmoq
-    Getaway with – qochmoq
-    Getup – turmoq
-    Movein – ko'chmoq
-    Putaway – qaytarmoq
-    Wakeup – uyg'onmoq
-    Washup – yuvinmoq
-    Againstthelaw – qonungaqarshi
-    Attheageof – ...yoshda
-    Inpublic – jamoatjoyida
-    Inresponseto – ...gajavobtarzida
-    Intouch(with) – ... bilan aloqada
-    Inyourteens/twenties/etc – o'n/yigirmayoshda
-    Agree – rozi bo'lmoq
-    Agreement – kelishuv
-    Disagree – rozibo'lmaslik
-    Belief – ishonch
-    Believe – ishonmoq
-    (un)believable – ishonar(siz)
-    Courage – jasurlik
-    Courageous – jasur
-    Elect – saylamoq
-    Election – saylov
-    Equal – teng
-    Equality – tenglik
-    Unequal – teng emas
-    Life – hayot
-    Live – jonli
-    Alive – tirik
-    Nation – millat
-    Nationality – millat
-    (inter)national – xalqaro
-    Peace – tinchlik
-    Peaceful(ly) – tinchtarzda
-    Prison – qamoq
-    Prisoner – maxbus
-    Shoot – o'quzmoq
-    Shot – shootfe'liningo'tganzamonshakli
-    Shot – shootfe'liningpastparticipleshakli
-    Shooting – o'quzish
-    Angry(withsb)about – kimdandir... uchun jahlda
-    Guilty of – ...ningaybdori
-    Accusesbof – kimnidir...daayblamoq
-    Blamesb for – kimnidir... uchun ayblamoq
-    Blamesthon – birornarsani...daayblamoq
-    Criticisesb for – kimnidir... uchun tanqid qilmoq
-    Forget about – ... haqida unutmoq
-    Forgivesb for – kmnidir... uchun kechirmoq
-    Invitesbto – kimnidir...gataklif qilmoq
-    Punishsb for – kimnidir... uchun jazolamoa
-    Sharesth with – birornarsani... bilan bo'lishmoq
-    Smileat – ...gakulmoq
-
-Unit 27: Workingandearning - ishlashvapultopish
-    Ambition – orzu-istak
-    Application – ariza
-    Bankaccount – bankhisobi
-    Boss – boshliq
-    Career – karyera
-    Colleague – hamkasb
-    Company – kompaniya
-    Contract – shartnoma
-    Department – vazirlik
-    Deserve – xohlamoq
-    Earn – ishlabpultopmoq
-    Fame – shuhrat
-    Goal – maqsad
-    Impress – hayronqoldirmoq
-    Income – daromad
-    Industry – sanoat
-    Interview – intervyu
-    Leader – lider
-    Manager – menejer
-    Pension – pensiya / nafaqa
-    Poverty – kuch
-    Pressure – bosim
-    Previous – oldingi
-    Profession – kasb
-    Retire – nafaqaga chiqmoq
-    Salary – maosh
-    Staff – xodim
-    Strike – ishtashlamoq
-    Tax – soliq
-    Wealthy – boy
-    Calloff – bekor qilmoq
-    Giveback – qaytarmoq
-    Goon – 1.davom etmoq 2.sodir bo'lmoq
-    Putoff – kechiktirmoq
-    Setup – boshlamoq(masalan / biznes yoki biror tashkil otni yuritishni)
-    Stayup – kechyotmoq
-    Takeaway – olibtashlamoq
-    Takeover – nazoratniqo'lga olmoq
-    Atthemoment – hozir / aynivaqtda
-    Incharge(of) – ...gamas'ul
-    Onbusiness – biznesda
-    Onstrike – ishlashnito'xtatmoq
-    Ontime – vaqtida
-    Onduty – hizmatda
-    Offduty – majburiyatsiz
-    Assist – yordam bermoq
-    Assistant – yordamchi
-    Assistance – yirdam
-    Beg – tilanmoq
-    Beggar – tilanchi
-    Bos – boshliq
-    Bossy – boshliqlargaxosxarakterli
-    Employ – ish bermoq
-    Employment – ish
-    Unemployment – ishsizlik
-    Employer – ishberuvchi
-    Employee – yollanmaishchi
-    Unemployed – ishsiz
-    Fame – shuhrat
-    Famous – mashhur
-    Occupy – qo'lgakiritmoq
-    Occupation – kasb
-    Office – ofis / idora
-    Officer – offitser
-    Official – rasmiy
-    Unofficial – norasmiy
-    Retire – nafaqaga chiqmoq
-    Retired – nafaqada
-    Retirement – nafaqaga chiqish
-    Safe – xavfsiz
-    Save – saqlamoq
-    Unsafe – xavfli
-    Safety – xavfsizlik
-    Succed – muvaffaqiyatgaerishmoq
-    Success – muvaffaqiyat
-    Successful – muvaffaqiyatli
-    Unsuccessful – muvaffaqiyatsiz
-    Careful with – ... bilan ehtiyotkor
-    Difficult for – ... uchun qiyin
-    Fedup with – ...danzerikkan
-    Ready for – ... uchun tayyor
-    Responsible for – ... uchun mas'ul
-    Apply for – ... uchun ariza
-    Depend on – ...gabog'liq
-    Inform sb about – kimdirga... haqida xabar bermoq
-    Refer to – ...gabog'liq
-    Work as – ... sifatida ishlamoq
-    Work for – ... uchun ishlamoq
-    A kind of – ...ningturi
-
-Unit 30: Bodyandlifestyle - tanavahayot tarzi
-    Affect – ta'sir qilmoq
-    Balance – muvozanat
-    Benefit – foyda
-    Breathe – nafas olmoq
-    Chew – chaynamoq
-    Chop – kesmoq
-    Contain – o'zichiga olmoq
-    Cough – yo'tal
-    Cure – davolamoq / dori
-    Exercise – mashq
-    Flu – gripp
-    Have an operation – operatsiyaniboshdano'tkazmoq
-    Healthy – sog'lom
-    Ignore – rad etmoq  / e'tiborsizqoldirmoq
-    Infection – infeksiya
-    Ingredient – tarkibiyqism
-    Injury – yarador
-    Limit – chegara
-    Meal – taom
-    Pill – dori
-    Recover – sog'aymoq
-    Salty – sho'r
-    Slice – bo'lak
-    Sour – aynigan
-    Spicy – zirovorli
-    Stir – aralashtirmoq
-    Suffer – azoblanmoq
-    Taste – tatibko'rmoq
-    Treatment – davolash
-    Vitamin – vitamin
-    Cutdown(on) – kamaytirmoq
-    Falldown – yi qilmoq
-    Getover – sog'aymoq
-    Gooff – aynimoq
-    Liedown – yumalabyotmoq
-    Puton – vaznorttirmoq
-    Sitdown – o'tirmoq
-    Standup – turmoq
-    Atnight – tunda
-    Atrisk – xavfda
-    Inaddition(to) – ...gaqo'shimchatarzda
-    Incomparisonto/with – ... bilan taqqoslaganda
-    Inshape – yaxshiqomatda
-    Onadiet – parhezda
-    Bake – nonyopmoq
-    Baker – novvoy
-    Bakery – novvoyxona
-    Bend – egmoq / bukmoq
-    Bent – bendfe'liningo'tganzamonshakli
-    Bent – bendfe'liningpastparticipleshakli
-    Cook – pishirmoq
-    Cooker – oshpaz
-    Cookery – taomlarningtayyorlanishivaretseptiyozilgankitob
-    Intend – nazardatutmoq
-    Intention – niyat
-    Intentional – o'ylabqilingan
-    Jog – sekinyugurmoq
-    Jogging – sekinyugurish
-    Jogger – sekinyuguruvchi
-    Medicine – dori
-    Medical – tibbiy
-    Pain – og'riq
-    Painful – og'riqli
-    Painless – og'riqsiz
-    Reduce – qisqartirmoq
-    Reduction – qisqartma
-    Sense – sezgi
-    Sensible – aqlli
-    Sensitive – sezgir
-    Weigh – vazno'lchamoq
-    Weight – vazn
-    Addictedto – ...gao'rganibqolgan
-    Allergicto – ...gaallergik
-    Coveredin/with – ... bilan qoplangan
-    Pleased with – ...danmamnun
-    Combinesth with – bironnarsani... bilan aralashtirmoq
-    Complaion(tosb)about – kimgadir... haqida shikoyat qilmoq
-    Diefrom/of – ...dano'lmoq
-    Fight against – ...gaqarshikurashmoq
-    Recover from – ...dansog'aymoq
-    Smellof – ...ninghidi
-    Acure for – ... uchun dori
-    Arecipe for – ... uchun retsept
-
-Unit 33: Creatingandbuilding - yaratishvabunyodetish
-    Ancient – qadimiy
-    Checked – katak-katak
-    Cotton – paxta
-    Create – yaratmoq
-    Design – dizayn
-    Fix – o'rnatmoq
-    Fold – buklamoq
-    Gallery – galareya
-    Improvement – yaxshilanish
-    Loose – keng
-    Maintain – saqlamoq
-    Match – mos
-    Material – material
-    Notice – payqamoq
-    Pattern – naqsh / bezak
-    Pile – to'da
-    Practical – amaliy
-    Rough – g'adir-budur
-    Shape – shakl
-    Silk – shoyi
-    Sleeve – yeng
-    Smooth – tekis
-    Stretch – cho'zmoq
-    Striped – yo'l-yo'l
-    Style – uslub
-    Suit – kostyum
-    Suitable – qulay
-    Tear – yirtmoq
-    Tight – qattiq
-    Tool – asbob
-    Cutoff – qirqmoq
-    Doup – tugma yoki zamoknio'tkazmoq
-    Fillup – to'ldirmoq
-    Haveon – kiymoq
-    Leaveout – ajratmoq
-    Puton – kiymoq
-    Takeoff – yechmoq
-    Tryon – kiyibko'rmoq
-    Attheback(of) – ...ningorqasida
-    Attheend(of) – ...ningoxirida
-    Infashion/style – modada / urfda
-    Infront(of) – ...ningyonida
-    Inthecorner(of) – ...ningburchagida
-    Outoffashion/style – urfda emas
-    Art – san'at
-    Artist – san'atkor
-    Artistic – badiiy
-    Break – sindirmoq
-    Broke – breakfe'liningo'tganzamonshakli
-    Broken – breakfe'liningpastparticipleshakli
-    Breakable – sinadigan
-    Unbreakable – sinmas
-    Compose – yaratmoq
-    Composition – kompozitsiya / musiqaasari
-    Composer – bastakor
-    Exhibit – ko'rsatmoq
-    Exhibition – ko'rgazma
-    Free – erkin
-    Freedom – erkinlik
-    Hand – qo'l
-    Handful – birsiqim
-    Handle – ushlamoq
-    Imagine – tasavvur qilmoq
-    Imagination – tasavvur
-    Imaginative – tasavvurgaboy
-    Intelligent – aqlli
-    Itelligence – aql
-    Perfect – a'lo / mukammal
-    Perfection – mukammallik
-    Imperfect – nuqsonli
-    Prepare – tayyorlanmoq
-    Preparation – tayyorgarlik
-    Amazedat/by – ...danhayron
-    Disappointed with – ...danxafabo'lgan
-    Familiar with – ... bilan tanish
-    Involvedin – ... bilan shug'ullangan
-    Similarto – ...gao'xshash
-    Changesth(fromsth)into – ...gao'zgartirmoq
-    Describesthas – bironnarsani...dektasvirlamoq
-    Explainsthto – bironnarsani...gatushuntirmoq
-    Remindsbof – kimgadir...nieslatmoq
-    Removesth from – bironnarsani...danchiqarmoq
-    Aninfluenceon – ...gata'sir
-    Apictureof – ...ningsurati
-
-Unit 36: Natureandtheuniverse - tabiatvaborliq
-    Amazing – hayratlanarli
-    Climate – iqlim
-    Countryside – qishloq
-    Environment – atrof-muhit
-    Extinct – yo'qbo'libketgan / qirilibketgan
-    Forecast – oldindan aytmoq
-    Freezing – muzlagan
-    Global – ommaviy
-    Heatwave – issiqmuddat
-    Insect – hashorat
-    Lightning – chaqmoq
-    Litter – axlattashlamoq
-    Local – mahalliy
-    Locate – joylashmoq
-    Mammal – sutemizuvchi
-    Mild – yumshoq
-    Name – ism
-    Origin – kelib chiqish
-    Planet – sayyora
-    Preserve – saqlamoq / muhofaza qilmoq
-    Recycle – qaytaishlamoq
-    Reptile – sudralibyuruvchilar
-    Rescue – qochmoq
-    Setellite – sun'iyyo'ldosh
-    Shower – dush
-    Solarsystem – quyoshsist emas i
-    Species – tur
-    Th under – momoqaldiroq
-    Wild – yovvoyi
-    Wildlife – yovvoyihayot
-    Blowup – portlamoq
-    Buildup – oshmoq
-    Clearup – tozalamoq
-    Goout – kuyishnito'xtatmoq
-    Keepout – kirishdansaqlamoq
-    Putdown – tashlamoq
-    Putout – kuyishdansaqlamoq
-    Putup – ilmoq
-    Atmost – ko'p
-    Atthetop/bottom(of) – ...ningusti/yuqorisida
-    Inthebeginning – boshlanishida
-    Inthedistance – masofada
-    Intotal – umumiy
-    Ontop(of) – ...ningyuqorisida
-    Centre – markaz
-    Central – markaziy
-    Circle – aylana
-    Circular – aylana
-    Danger – xavf
-    Dangerous – xavfli
-    Deep – chuqur
-    Deeply – chuqurtarzda
-    Depth – chuqurlik
-    Desyroy – vayron qilmoq
-    Destruction – vayrona
-    Destructive – vayronqiluvchi
-    Fog – tuman
-    Foggy – tumanli
-    Garden – bog'
-    Gardener – bog'bon
-    Gardening – bog'
-    Invade – bostiribkirmoq
-    Invasion – istilo / bosqin
-    Invader – bosqinchi
-    Nature – tabiat
-    Natural – tabiiy
-    Naturally – tabiiytarzda
-    Pollute – ifloslamoq
-    Pollution – ifloslanish
-    Polluted – ifloslangan
-    Afraid of – ...danqo'rqqan
-    Aware of – ...danxabardor
-    Enthusiastic about – ... haqida ta'sirlangan
-    Seious about – ... haqida jiddiy
-    Shortof – kam
-    Escape from – ...danqochmoq
-    Preventsb from – kimnidir...dansaqlamoq
-    Savesth from – nimanidir...danasramoq
-    Think about – ... haqida o'ylamoq
-    Worry about – ... haqida xavotir olmoq
-    Damageto – ...gazarar
-    Anincreasein – ...dao'sish
-
-Unit 39: Laughingandcrying - kulishvayig'lash
-    Amusing – kuldiradigan
-    Annoy – jahl qilmoq  / achchiqlanmoq
-    Attitude – munosabat
-    Bad – tempered-yomonhulqli
-    Behave – o'zinitutmoq
-    Bully – zo'ravonlik qilmoq
-    Calm – tinch
-    Celebrate – nishonlamoq
-    Character – xarakter
-    Depressed – depressiyada
-    Embarassing – uyatliholat
-    Emotion – his-hayajon / emotsiya
-    Enthusiastic – zavqqato'la
-    Feeling – his
-    Glad – mamnun
-    Hurt – shikastlamoq
-    Miserable – g'amgin
-    Naughty – bo'ysunmas
-    Noisy – shovqinli
-    Polite – xushmuomala
-    React – ta'sir qilmoq
-    Regret – afsuslanmoq
-    Ridiculous – kulgili
-    Romantic – romantik
-    Rude – qo'pol
-    Senseofhumour – yumorhisi
-    Shy – uyalchan
-    Stress – stressiya
-    Tellajoke – latifa aytmoq
-    Upset – xafa
-    Calmdown – tinchlanmoq
-    Cheerup – xursand bo'lmoq
-    Comeon – tezlashmoq
-    Goon – davomettirmoq
-    Hangon – kutmoq
-    Runaway(from) – qochmoq
-    Shutup – gapirishdanto'xtamoq
-    Speakup – balandovozdagapirmoq
-    Atfirst – boshida
-    Atlast – oxirida
-    Attimes – ba'zida
-    Insecret – sirlitarda
-    Inspiteof – ...gaqaramasdan
-    Intears – yoshda / yig'ida
-    Bore – zerikmoq
-    Boring – zerikarli
-    Bored – zerikkan
-    Comedy – konediya
-    Comedian – komedian
-    Emotion – his-hayajon / emotsiya
-    Emotional – hayajonli
-    Energy – energiya
-    Energetic – energetik
-    Excite – hayajonlantirmoq
-    Excitement – xursandchilik
-    Exciting – hayajonli
-    Excited – hayajonlangan
-    Feel – his qilmoq
-    Felt – feelfe'liningo'tganzamonshakli
-    Felt – feelfe'liningpastparticipleshakli
-    Feeling – his
-    Happy – xursand
-    Unhappy – xafa
-    Happiness – quvonch
-    Unhappiness – xafalik
-    Hate – nafratlanmoq
-    Hatred – nafrat
-    Noise – shovqinnoisy-shovqinli
-    Noisily – shovqinlitarzda
-    Symapthy – hamdardlik
-    Symathise – hamdardlikbildirmoq
-    Sympathetic – hamdard
-    Ashamedof – ...danuyalgan
-    Embarassed about – ...danuyalgan
-    Frightenedof – ...danqo'rqqan
-    Happyabout/with – ...danxursand
-    Nervous about – ...danasabiylashgan
-    Scared of – ...danqo'rqqan
-    Sorryabout/for – ... uchun afsusda
-    Surprisedat/by – ...danhayratlangan
-    Tired of – ...dancharchagan
-    Congrutulatesbon – kimdirni... bilan tabriklamoq
-    Laughat – ...gakulmoq
-    Ajoke about – ... haqida hazil
-
-Unit 42: Problemsandsolutions - muammolarvayechimlar
-    Accident – halokat
-    Assume – tahmin qilmoq
-    Cause – sabab bo'lmoq
-    Claim – talab qilmoq
-    Complain – shikoyat qilmoq
-    Convince – ishontirmoq
-    Criticise – tanqida qilmoq
-    Deny – rad etmoq
-    Discussion – muhokama
-    Doubt – shubha
-    Encourage – qo'llamoq
-    Getridof – qutulmoq
-    Gossip – g'iybat
-    Ideal – mukammal / ideal
-    Insult – haqorat qilmoq
-    Investigate – tekshirib chiqmoq
-    Negative – salbiy
-    Positive – ijobiy
-    Praise – maqtamoq
-    Pretend – mug'ombirlik qilmoq
-    Purpose – maqsad
-    Refuse – rad etmoq
-    Result – natija
-    Rumour – mish-mish
-    Sensible – aqlli
-    Serious – jiddiy
-    Spare – bo'sh
-    Theory – nazariya
-    Thought – o'y-fikr
-    Warn – ogohlantirmoq
-    Hangup – ilmoq(kiyimlarni)
-    Pickup – olmoq
-    Putback – qaytarmoq
-    Runout(of) – tugamoq
-    Shareout – bo'lishmoq
-    Sortout – muammonihal qilmoq
-    Watchout – ehtiyotbo'l
-    Workout – yechimtopmoq
-    Byaccident/mistake – halokatda/xatotufayli
-    Inamess – tartibsizlikda
-    Indanger(of) – xavfda
-    Inmyview – qarashimcha / fikrimcha
-    Introuble – muammoda
-    Underpressure – bosimostida
-    Advice – maslahat
-    Advise – maslahat bermoq
-    Adviser – maslahatchi
-    Confuse – chalkashmoq
-    Confused – chalkashgan
-    Confusion – chalkash
-    Except – istisno qilmoq
-    Exception – istisno
-    Help – yordam bermoq
-    Helpful – foydali
-    Unhelpful – foydasiz
-    Helpless – yordamgamuhtoj
-    Luck – omad
-    Lucky – omadli
-    Unlucky – omadsiz
-    Luckily – yaxshiyamki
-    Unluckily – baxtgaqarshi
-    Prefer – afzalko'rmoq
-    Preference – afzallik
-    Preferable – ma'qul
-    Recommend – tavsiya qilmoq
-    Recommendation – tavsiya
-    Refuse – inkor qilmoq  / norozi bo'lmoq
-    Refusal – norozilik
-    Solve – hal qilmoq
-    Solution – yechim
-    Suggest – maslahat bermoq
-    Suggestion – maslahat
-    Sureabout/of – ...gaishonchikomil
-    Advise against – ...gaqarshimaslahat bermoq
-    Agree(withsb)about – ... haqida kimdirgaqo'shilmoq
-    Approveof – ...danxursand bo'lmoq
-    Believein – ...gaishonmoq
-    Deal with – ... bilan shug'ullanmoq
-    Happento – sodir bo'lmoq
-    Hidesthfromsb – bironnarsankimdamdiryoshirmoq
-    Insiston – ...daqat'iyatli bo'lmoq
-    Relyon – ...gasuyammoq
-    Anadvantageof – ...ningfodasi
-    Asolutionto – ...gayechim
+Unit I:
+    Mean (v) – anglatmoq, ma'noni bildirmoq
+    Mind (v) – qarshi bo'lmoq, e'tiroz bildirmoq
+    Abseiling (n) – arqon bilan qoyadan tushish sporti
+    Anxious (adj) – xavotirli, tashvishli
+    Ashamed (adj) – uyalgan, xijolat bo'lgan
+    Basketball (n) – basketbol
+    Beach (n) – plyaj, dengiz qirg'og'i
+    Beach volleyball (n) – plyaj voleyboli
+    Believe (v) – ishonmoq
+    Belong (v) – tegishli bo'lmoq
+    Bike (n) – velosiped
+    Bike ride (n) – velosipedda sayr qilish
+    Board games (n) – stol o'yinlari (shaxmat, narda va h.k.)
+    Boat (n) – qayiq, kema
+    Boat trip (n) – qayiqda sayr
+    Bored (adj) – zerikkan
+    Café (n) – kafe
+    Car (n) – mashina, avtomobil
+    Cards (n) – qarta o'yini, kartalar
+    Castle (n) – qasr, qal'a
+    Cathedral (n) – katedral, bosh cherkov
+    Church (n) – cherkov
+    Confused (adj) – chalqashgan, boshi qotgan
+    Cross (adj) – jahli chiqqan, xafa
+    Cycling (n) – velosiped uchish sporti
+    Delighted (adj) – juda xursand, mamnun
+    Disappointed (adj) – hafsalasi pir bo'lgan, umidsizlangan
+    Dishonest (adj) – nopok, vijdonsiz, yolg'onchi
+    Disloyal (adj) – vafosiz, sodiq bo'lmagan
+    Disorganised (adj) – tartibsiz, rejasiz
+    Eat out (v) – ko'chada (restoranda) ovqatlanmoq
+    Embarrassed (adj) – xijolat bo'lgan, uyalgan
+    Envious (adj) – hasadgo'y, havasi kelgan
+    Excited (adj) – hayajonlangan, xursand
+    Excursion (n) – ekskursiya, sayohat
+    Flexible (adj) – moslashuvchan, qayishqoq
+    Forget (v) – unutmoq
+    Frightened (adj) – qo'rqqan
+    Harbour (n) – gavan, kema bandargohi
+    Hard-working (adj) – mehnatkash, mehnatsevar
+    Hate (v) – nafratlanmoq
+    Hire (v) – ijaraga olmoq
+    Honest (adj) – halol, vijdonli
+    Impatient (adj) – sabrsiz
+    Inflexible (adj) – moslashmaydigan, qaysar
+    Insensitive (adj) – bemehr, his-tuyg'usiz
+    Kayak (n) – kayak (qayiq turi)
+    Kayaking (n) – kayakda suzish sporti
+    Kind (adj) – mehribon, xushfe'l
+    Know (v) – bilmoq
+    Like (v) – yoqtirmoq
+    Love (v) – sevmoq, yaxshi ko'rmoq
+    Loyal (adj) – sodiq, vafodor
+    Market (n) – bozor
+    Monument (n) – yodgorlik, haykal
+    Mosque (n) – masjid
+    Mountain biking (n) – tog'da velosiped uchish sporti
+    National park (n) – milliy bog', qo'riqxona
+    Need (v) – muhtoj bo'lmoq, kerak bo'lmoq
+    Old town (n) – eski shahar
+    Opera house (n) – opera teatri
+    Organised (adj) – tartibli, uyushgan
+    Outgoing (adj) – kirishimli, kirishuvchan
+    Palace (n) – saroy
+    Patient (adj) – sabrli
+    Prefer (v) – afzal ko'rmoq
+    Proud (adj) – mag'rur, faxrlanadigan
+    Reliable (adj) – ishonchli
+    Relieved (adj) – yengil tortgan (tashvishdan qutulgan)
+    Remember (v) – eslamoq, esda saqlamoq
+    Restaurant (n) – restoran
+    Ruins (n) – xarobalar, vayronalar
+    Sensitive (adj) – ta'sirchan, nozik
+    Shocked (adj) – hayratda qolgan, daxshatga tushgan
+    Shopping (n) – xarid qilish, bozorlik
+    Shopping district (n) – xaridlar hududi (savdo markazlari joyi)
+    Shy (adj) – uyatchan, tortinchoq
+    Skateboarding (n) – skeytbord uchish sporti
+    Souvenir (n) – esdalik sovg'asi, suvenir
+    Square (n) – maydon (shahardagi)
+    Statue (n) – haykal, statuya
+    Sunbathe (v) – quyoshda tobllanmoq
+    Suspicious (adj) – shubhali, shubhalanuvchan
+    Swimming (n) – suzish sporti
+    Table tennis (n) – stol tennisi
+    Terrified (adj) – daxshatga tushgan, qattiq qo'rqqan
+    Theatre (n) – teatr
+    Theme park (n) – istirohat bog'i (attraksionlar bog'i)
+    Tower (n) – minora, qasr
+    Understand (v) – tushunmoq
+    Unkind (adj) – bemehr, qo'pol
+    Unreliable (adj) – ishonchsiz
+    Upset (adj) – xafa, tushkun
+    Video games (n) – video o'yinlar
+    Visit (v) – tashrif buyurmoq
+    Walk (n) – piyoda sayr
+    Want (v) – xohlamoq
+    Wildlife park (n) – yovvoyi tabiat bog'i (hayvonot bog'i turi)
+Unit 1:
+    Accusing (adj) – ayblovchi, ayblov ohangidagi
+    Adolescence (n) – o'smirlik davri
+    adolescent (adj/n)o'smir, balog'at yoshidagi
+    Adult (n) – katta yoshli odam, voyaga yetgan
+    Aggressive (adj) – tajovuzkor, urushqoq
+    Arrogant (adj) – takabbur, manman
+    Be born (v) – tug'ilmoq
+    Be brought up (v) – tarbiya topmoq, voyaga yetkazilmoq
+    Bitter (adj) – achchiq (alamli, xafa ma'nosida)
+    Calm (adj) – xotirjam, tinch
+    Career (n) – karyera, mehnat faoliyati
+    Catch up with (phr v) – yetib olmoq, yangiliklarni bilib olmoq
+    Centenarian (n) – 100 yoshga kirgan odam
+    Complimentary (adj) – maqtovli / bepul (hadya qilingan)
+    Concern (n) – tashvish, xavotir
+    Concerned (adj) – xavotirlangan, qayg'urgan
+    Critical (adj) – tanqidiy
+    Criticism (n) – tanqid
+    Dependence (n) – qaramlik, bog'liqlik
+    Dependent (adj) – qaram, bo'liq
+    Distrust (n) – ishonchsizlik
+    Distrustful (adj) – ishonchsiz, shubhalanuvchan
+    Divorced (adj) – ajrashgan
+    Drive (v) – mashina haydamoq
+    Elderly (adj) – yoshi ulug', keksaygan
+    Emigrate (v) – mamlakatdan ko'chib ketmoq
+    Emotion (n) – his-tuyg'u, emotsiya
+    Emotional (adj) – hissiyotga beriluvchan, emotsional
+    Engaged (adj) – unashtirilgan
+    Enthusiastic (adj) – g'ayratli, ishtiyoqli
+    Fall in love (phr v) – sevib qolmoq
+    Family (n) – oila
+    Fit in with (phr v) – moslashmoq, guruhga kirishib ketmoq
+    Free (adj) – erkin / bepul
+    Freedom (n) – erkinlik, ozodlik
+    Get away (phr v) – qochib ketmoq, dam olishga ketmoq
+    Get away with (phr v) – jazodan qutulib qolmoq
+    Get on with (phr v) – (kimdir bilan) chiqishib ketmoq
+    Get up (phr v) – o'rindan turmoq
+    Get up to (phr v) – biror ish bilan band bo'lmoq (sho'xlik qilmoq)
+    Go back (phr v) – qaytib bormoq
+    Go back on (phr v) – va'dasidan qaytmoq
+    Go in (phr v) – ichkariga kirmoq
+    Go in for (phr v) – qiziqmoq, musobaqada qatnashmoq
+    Go through with (phr v) – ishni oxiriga yetkazmoq (qiyin bo'lsa ham)
+    Grandparent (n) – buva yoki buvi
+    Grateful (adj) – minnatdor
+    Grow up (phr v) – ulg'aymoq, o'smoq
+    Ideal (adj) – ideal, mukammal
+    Impatience (n) – sabrsizlik
+    In your teens (adj) – o'smirlik yoshida (13-19 yosh)
+    In your twenties (adj) – yigirma yoshlarda (20-29 yosh)
+    Infant (n) – chaqaloq, go'dak
+    Inherit (v) – meros qilib olmoq
+    Irritated (adj) – g'ashni keltiradigan, jahli chiqqan
+    Irritation (n) – g'ashlik, jizg'anaklik
+    Job (n) – ish, vazifa
+    Live up to (phr v) – umidlarni oqlamoq (kutgandek bo'lmoq)
+    Look up (phr v) – ma'lumot qidirmoq (lug'atdan va h.k.)
+    Look up to (phr v) – hurmat qilmoq, havas qilmoq
+    Make up (phr v) – o'ylab topmoq / yarashib olmoq / grim qilmoq
+    Make up for (phr v) – o'rnini qoplamoq, kompensatsiya qilmoq
+    Married (adj) – turmush qurgan, uylangan
+    Middle-aged (adj) – o'rta yoshli (40-60 yoshlar)
+    Miserable (adj) – g'arib, baxtsiz, achinarli
+    Nostalgic (adj) – nostaljik, o'tmishni qo'msovdigan
+    Optimistic (adj) – optimistik, kelajakka ishonuvchan
+    Pass away (v) – vafot etmoq
+    Pessimistic (adj) – pessimistik, tushkun
+    Privacy (n) – shaxsiy hayot daxlsizligi, xosilik
+    Private (adj) – shaxsiy, xususiy
+    Put up with (phr v) – chidamoq, sabr qilmoq
+    Retire (v) – nafaqaga chiqmoq
+    Run out of (phr v) – tugab qolmoq (tuz, vaqt, pul va h.k.)
+    Safe (adj) – xavfsiz
+    Safety (n) – xavfsizlik
+    Sarcastic (adj) – pichingli, piching gapiradigan
+    Settle down (v) – joylashmoq, oila qurib tinchimoq
+    Sign up for (phr v) – ro'yxatdan o'tmoq, a'zo bo'lmoq
+    Split up (phr v) – ajrashmoq, munosabatlarni uzmoq
+    Sympathetic (adj) – hamdard, achinuvchan
+    Toddler (n) – taltayib qadam tashlayotgan bola (1-3 yosh)
+    University (n) – universitet
+    Urgent (adj) – shoshilinch, kechiktirib bo'lmaydigan
+    Walk out on (phr v) – tashlab ketmoq (oilani, sherikni)
+    Work out (phr v) – mashq qilmoq / yechim topmoq
+Unit 2:
+    25-metre (adj) – 25 metrlik
+    300-seat (adj) – 300 o'rinli
+    Across (prep) – orqali, bo'ylab, narigi tomoniga
+    Air-conditioned (adj) – konditsioner o'rnatilgan
+    All along (prep) – boshidan beri, bo'ylab
+    All over (prep) – hamma joyda, butunlay
+    All-weather (adj) – har qanday ob-havoga mos
+    Along (prep) – yoqalab, bo'ylab
+    Art club (n) – san'at to'garagi
+    Astronomy club (n) – astronomiya to'garagi
+    Athletics track (n) – yugurish yo'lakchasi (yengil atletika uchun)
+    Bake (v) – pishirmoq (shirinlik, non)
+    Baking club (n) – pazandachilik (pishiriq) to'garagi
+    Ballroom dancing (n) – ball raqslari
+    Ballroom dancing club (n) – ball raqslari to'garagi
+    Basketball court (n) – basketbol maydonchasi
+    Below (prep) – pastda, quyida
+    Beside (prep) – yonida, yonboshida
+    BMXing (n) – BMX velosiped sporti
+    Bowling (n) – bouling
+    Bowling alley (n) – bouling zali
+    Boxing ring (n) – boks ringi
+    Brightly lit (adj) – yorug' yoritilgan
+    By (prep) – yonida / tomonidan / orqali
+    Camping (n) – kemping (palatada dam olish)
+    Chess (n) – shaxmat
+    Climbing wall (n) – qoyaga dirmashish devori (trenajyor)
+    Collect (v) – to'plamoq, kolleksiya qilmoq
+    Computer club (n) – kompyuter to'garagi
+    Dance studio (n) – raqs studiyasi
+    Debating society (n) – munozara (debat) klubi
+    Drama (n) – drama, teatr san'at
+    Drama society (n) – teatr jamoasi/to'garagi
+    Draw (v) – rasm chizmoq (qalamda)
+    Eighteen-hole (adj) – 18 teshikli (golf maydoni uchun)
+    Eight-lane (adj) – 8 yo'lakli (yugurish/suzish uchun)
+    Film club (n) – kino to'garagi
+    Fitness club (n) – fitnes klub
+    Football pitch (n) – futbol maydoni
+    Full-sized (adj) – to'liq hajmdagi (standart o'lchamdagi)
+    Golf course (n) – golf maydoni
+    Gymnastics (n) – gimnastika
+    Handball club (n) – gandbol to'garagi
+    Hang out (v) – vaqtni bekorchi o'tkazmoq, aylanib yurmoq
+    High-speed (adj) – yuqori tezlikdagi
+    Horse riding (n) – ot minish
+    Ice hockey (n) – muz ustidagi xokkey
+    Ice rink (n) – muz maydoni (katok)
+    Ice skating (n) – konki uchish
+    Martial arts (n) – jang san'atlari (karate, dzyudo va h.k.)
+    Musical instrument (n) – musiqa cholg'u asbobi
+    Open-air (adj) – ochiq osmon ostidagi
+    Photography club (n) – fotosurat to'garagi
+    Pie (n) – pirog
+    Pudding (n) – pudding (shirinlik turi)
+    Rollerblading (n) – rolik uchish
+    Running (n) – yugurish
+    Salad (n) – salat
+    Sandwich (n) – sendvich
+    School choir (n) – maktab xori
+    School orchestra (n) – maktab orkestri
+    Science club (n) – ilm-fan to'garagi
+    Social media (n) – ijtimoiy tarmoqlar
+    Solar-heated (adj) – quyosh energiyasi bilan isitiladigan
+    Soundproof (adj) – tovush o'tkazmaydigan
+    Soup (n) – sho'rva
+    State-of-the-art (adj) – eng zamonaviy, so'nggi rusmdagi
+    Stew (n) – dimlama (go'shtli va sabzavotli taom)
+    Stir-fry (n) – qovurilgan taom (tez qovurilgan sabzavot/go'sht)
+    Swimming pool (n) – suzish havzasi
+    Tennis court (n) – tennis korti
+    Text (v) – sms yozmoq
+    Video blog (v) – vblog yuritmoq
+    Volleyball (n) – voleybol
+    Weights (n) – toshlar (gantellar, giryalar)
+    Weights room (n) – trenajyor (tosh ko'tarish) zali
+    Well-equipped (adj) – yaxshi jihozlangan
+Unit 3:
+    Afraid (adj) – qo'rqqan
+    Anger (n) – g'azab, jahl
+    Angry (adj) – jahldor, g'azablangan
+    Ankle (n) – to'piq (oyoq qismi)
+    Antibiotics (n) – antibiotiklar
+    Anxiety (n) – xavotir, tashvish
+    Bandage (n) – bint, bog'ich
+    Bang your head (v) – boshingni urib olmoq
+    Blood (n) – qon
+    Bottom (n) – pastki qism, dumba
+    Brain (n) – miya
+    Break a bone (v) – suyakni sindirmoq
+    Bruise yourself (badly) (v) – tanani (qattiq) ko'kartirib olmoq
+    Burn yourself (v) – o'zini kuydirib olmoq
+    Calf (n) – boldir (oyoq mushagi)
+    Cheek (n) – yonoq, yuz
+    Chin (n) – iyak
+    Cream (n) – krem, maz
+    Cut yourself (badly) (v) – o'zini (qattiq) kesib olmoq
+    Depressed (adj) – tushkunlikka tushgan, depressiyadagi
+    Disgusted (adj) – ko'ngli aynigan, nafratlangan
+    Dressing (n) – jarohat bog'lami (yara ustiga qo'yiladigan tibbiy mato)
+    Elbow (n) – tirsak
+    Envy (n) – hasad, havas
+    Exercise (n) – mashq
+    Exercise (v) – mashq qilmoq
+    Eyebrow (n) – qosh
+    Eyelid (n) – qovoq (ko'z qovog'i)
+    Forehead (n) – peshona
+    Happiness (n) – baxt
+    Happy (adj) – baxtli
+    Hard (adv/adj) – qattiq, qiyin / tinmay, og'ir
+    Have a (bad) nosebleed (v) – burundan (qattiq) qon oqishi
+    Have a black eye (v) – ko'zning ko'karishi (urilganda)
+    Heart (n) – yurak
+    Heel (n) – tovon
+    Hip (n) – son, chanoq suyagi
+    Intestine (n) – ichak
+    Jaw (n) – jag'
+    Kidney (n) – buyrak
+    Level (n) – daraja
+    Level (v) – tekislamoq, tenglashtirmoq
+    Light (adj) – yengil / yorug'
+    Light (n) – yorug'lik, nur
+    Lip (n) – lab
+    Lung (n) – o'pka
+    Medicine (n) – dori-darmon / tibbiyot
+    Muscle (n) – mushak, muskul
+    Nail (n) – tirnoq / mix
+    Painkillers (n) – og'riq qoldiruvchi dorilar
+    Pride (n) – faxr, g'urur
+    Record (v) – yozib olmoq (audio/video)
+    Record (n) – rekord / yozuv, hujjat
+    Rest (n) – dam olish / qolgan qismi
+    Rest (v) – dam olmoq
+    Rib (n) – qovurg'a
+    Sad (adj) – xafa, g'amgin
+    Sadness (n) – g'am, qayg'u
+    Scalp (n) – bosh terisi
+    Shame (n) – uyat, sharmandalik
+    Shin (n) – boldir suyagi
+    Shoulder (n) – yelka
+    Show (v) – ko'rsatmoq
+    Show (n) – tomosha, shou
+    Skin (n) – teri
+    Skull (n) – kalla suyagi
+    Spine (n) – umurtqa pog'onasi
+    Sprain your wrist (v) – bilakni qayirib (shikastlab) olmoq
+    Stomach (n) – oshqozon, qorin
+    Surprise (n) – kutilmagan sovg'a, hayrat
+    Surprised (adj) – hayron qolgan
+    Thigh (n) – son (tizgacha bo'lgan qism)
+    Throat (n) – tomoq
+    Thumb (n) – bosh barmoq (qo'ldagi)
+    Toe (n) – oyoq barmog'i
+    Twist your ankle (v) – to'piqni qayirib olmoq
+    Waist (n) – bel
+    Work (n) – ish
+    Work (v) – ishlamoq
+    Wrist (n) – bilak
+    X-ray (n) – rentgen
+Unit 4:
+    Armchair (n) – kreslo (har ikki yonida suyanchig'i bor o'rindiq)
+    Attic (n) – chordoq
+    Balcony (n) – balkon
+    Basement (n) – yerto'la (podval)
+    Beautifully restored (adj) – chiroyli tarzda qayta ta'mirlangan
+    Blinds (n) – jalyuzi (deraza pardasi)
+    Bookcase (n) – kitob javoni
+    Bungalow (n) – burt, bir qavatli hovli uy (bungalo)
+    Carpet (n) – gilam
+    Cellar (n) – yerto'la (ko'pincha oziq-ovqat saqlash uchun)
+    Charming (adj) – jozibador, maftunkor
+    Chest of drawers (n) – komod (g'aladonli shkaf)
+    Coffee table (n) – jurnal stoli (kichik stol)
+    Conservatory (n) – oranjereya (uydagi shishaband gulxona)
+    Contemporary (adj) – zamonaviy
+    Conveniently located (adj) – qulay joylashgan
+    Cosy (adj) – shinam, qulay
+    Cramped (adj) – tor, qisilgan
+    Cupboard (n) – idish-tovoq shkafi
+    Curtains (n) – pardalar
+    Cushion (n) – divan yostig'i
+    Desk (n) – yozuv stoli
+    Detached house (n) – alohida turgan hovli uy
+    Dilapidated (adj) – qarovsiz qolgan, nurab bitgan
+    Dining table (n) – ovqatlanish stoli
+    Drive (n) – mashina yo'lagi (darvoza oldidagi)
+    Extension (n) – uyni kengaytirish uchun qurilgan qo'shimcha xona
+    Farmhouse (n) – ferma hovlisi, qishloq uyi
+    Fence (n) – devor, panjara
+    Fireplace (n) – kamin, o'choq
+    Flat (n) – kvartira
+    Flower bed (n) – gulzor
+    Front door (n) – tashqi eshik, bosh kirish eshigi
+    Garage (n) – garaj
+    Gate (n) – darvoza
+    Hall (n) – dahliz, zal
+    Hedge (n) – butalardan qilingan jonli devor
+    House plant (n) – xona guli
+    Houseboat (n) – kema-uy (suvdagi uy)
+    Housing estate (n) – turar-joy majmuasi (mikrorayon)
+    Lamp (n) – lamba, chiroq
+    Landing (n) – zinapoyalar orasidagi maydoncha
+    Lawn (n) – maysazor
+    Lively area (n) – gavjum, jonli hudud
+    Mansion (n) – hashamatli imorat, dacha
+    Microwave (n) – mikrotolqinli pech
+    Mirror (n) – ko'zgu, oyna
+    Mobile home (n) – g'ildirakli uy (furgon uy)
+    Path (n) – yo'lakcha, so'qmoq
+    Picture (n) – rasm, surat
+    Pond (n) – hovuz, ko'lmak
+    Popular area (n) – mashhur hudud
+    Porch (n) – ayvon, peshtoq
+    Rainwater (n) – yomg'ir suvi
+    Rubbish dump (n) – axlatxona
+    Rug (n) – kichik gilamcha (kovrolin)
+    Semi-detached house (n) – yonma-yon qurilgan ikki oilalik uy
+    Shipping container (n) – yuk tashish konteyneri
+    Shutters (n) – deraza tavaqalari (taxta to'siqlar)
+    Skyscraper (n) – osmono'par bino
+    Sliding doors (n) – surma eshiklar
+    Sofa (n) – divan
+    Sofa bed (n) – ochiladigan divan (karovat bo'ladigan)
+    Solar panels (n) – quyosh panellari
+    Spacious (adj) – keng, keng maydonli
+    Stairs (n) – zinapoya
+    Studio flat (n) – studiyali kvartira (bir xonali ochiq kvartira)
+    Substantial (adj) – katta, salmoqli, mustahkam
+    Terraced house (n) – qator qurilgan uylar (bir xil dizayndagi)
+    Thatched cottage (n) – somon tomli kottej
+    Tiny (adj) – mitti, juda kichik
+    Villa (n) – villa, qasrsimon hovli
+    Wardrobe (n) – kiyim shkafi
+Unit 5:
+    Few (det, pron) – kam, kam sonli (sanaladigan so'zlarga)
+    Little (det, pron) – kam, oz (sanalmaydigan so'zlarga)
+    Account (n) – akkaunt, shaxsiy hisob
+    All (det, pron) – hamma, barcha
+    Any (det, pron) – har qanday, biror
+    App (n) – ilova (muntazam dastur)
+    Art (n) – tasviriy san'at (fan sifatida)
+    Bluetooth headset (n) – Bluetooth quloqchini
+    Bluetooth speaker (n) – Bluetooth kalonkasi
+    Both (det, pron) – har ikkala, ikkalasi ham
+    Break a code (v) – kodni (shifrni) buzmoq
+    Button (n) – tugma
+    Camcorder (n) – videokamera
+    Click on (v) – ustiga bosmoq (sichqoncha bilan)
+    Come up with an answer (v) – javob o'ylab topmoq
+    Comment (v) – fikr qoldirmoq, izoh yozmoq
+    Copy (v) – nusxa olmoq
+    Create (v) – yaratmoq
+    Delete (v) – o'chirib tashlamoq
+    Design and technology (n) – dizayn va texnologiya (fan)
+    Digital radio (n) – raqamli radio
+    Double click on (phr v) – ikki marta bosmoq
+    Each (det, pron) – har bir
+    English (n) – ingliz tili
+    Enter (v) – kiritmoq / ichkariga kirmoq
+    Enter a competition (v) – musobaqada qatnashish uchun ariza bermoq
+    Every (det, pron) – har bir, barcha
+    Exchange messages (v) – xabar almashmoq
+    File (n) – fayl
+    Folder (n) – papka
+    Follow (v) – kuzatmoq / ergashmoq
+    Forward (v) – xabarni boshqaga yo'llamoq (boshqa odamga yuborish)
+    Games console (n) – o'yin konsoli (PlayStation va h.k.)
+    Geography (n) – geografiya
+    Have a conversation (v) – suhbatlashmoq
+    History (n) – tarix
+    I.C.T. (computing) (n) – informatika (axborot texnologiyalari fani)
+    Install (v) – o'rnatmoq (dasturni)
+    Link (n) – havola, silka
+    Log on (v) – tizimga (akkauntga) kirmoq
+    Many (det, pron) – ko'p (sanaladigan narsalar uchun)
+    Maths (n) – matematika
+    Memory stick (n) – fleshka
+    MP3 player (n) – MP3 pleyer
+    Music (n) – musiqa
+    No (det, pron) – yo'q, hech qanday
+    Page (n) – sahifa
+    Pass a test (v) – imtihondan (testdan) o'tmoq
+    Password (n) – parol, maxfiy kalit
+    Paste (v) – joylashtirmoq (nusxalangan narsani)
+    P.E. (physical education) (n) – jismoniy tarbiya (jismoniy tarbiya fani)
+    Print (v) – chop etmoq, pechat qilmoq
+    Profile (n) – profil, shaxsiy ma'lumotlar
+    Program (v) – dasturlash, kod yozish
+    Rate (v) – baholamoq (yulduzcha qo'ymoq va h.k.)
+    R.E. (religious education) (n) – dinshunoslik fani
+    Recycle bin (n) – korzina, axlat qutisi (kompyuterda)
+    Reset (v) – qayta sozlamoq, nollashtirmoq
+    Satnav (n) – navigator (sun'iy yo'ldosh navigatsiyasi)
+    Save (v) – saqlamoq (faylni)
+    Science (n) – tabiiy fanlar (fizika, kimyo, biologiya)
+    Scroll up/down (phr v) – tepaga/pastga aylantirmoq (ekranni)
+    Search (v) – qidirmoq
+    Search a website (v) – veb-saytdan qidirmoq
+    Set up (v) – o'rnatmoq, sozlamoq
+    Smartphone (n) – smartfon
+    Smartwatch (n) – aqlli soat
+    Social networking site (n) – ijtimoiy tarmoq sayti
+    Some (det, pron) – bir oz, bir qancha, ba'zi
+    Subscribe (v) – obuna bo'lmoq
+    Tablet (n) – planshet
+    Trash (n) – axlat / o'chirilgan fayllar qutisi
+    Update (v) – yangilamoq
+    Upload (v) – internetga yuklamoq
+    Username (n) – foydalanuvchi nomi (nik)
+    Video clip (n) – videoklip
+    Win a prize (v) – sovrin yutib olmoq
+    Word processor (n) – matn muharriri (Microsoft Word va h.k.)
+Unit 6:
+    Ambition (n) – maqsad, intilish, orzu
+    Ambitious (adj) – shijoatli, ulkan maqsadlari bor
+    Appeal to somebody (phr v) – kimgadir yoqmoq, jalb qilmoq
+    Arrest somebody (for something) (phr v) – kimnidir (biror narsa uchun) hibsga olmoq
+    Ask somebody out (phr v) – uchrashuvga taklif qilmoq
+    Be good at communicating (v) – muloqotga yaxshi bo'lmoq (tez til topishish)
+    Bring something up (phr v) – mavzuni o'rtaga tashlamoq / bola tarbiyalamoq
+    Call something off (phr v) – bekor qilmoq (tadbir, uchrashuvni)
+    Cheerful (adj) – quvnoq, xushchaqchaq
+    Cheerfulness (n) – quvnoqlik
+    Come across something (phr v) – tasodifan duch kelib qolmoq
+    Complain about something (phr v) – biror narsa haqida shikoyat qilmoq
+    Count on somebody (phr v) – kimgadir ishonmoq (suyanmoq)
+    Creative (adj) – ijodkor, kreativ
+    Creativity (n) – ijodkorlik, kreativlik
+    Employ somebody as something (phr v) – kimnidir biror vazifaga ishga olmoq
+    Enthusiasm (n) – g'ayrat, ishtiyoq, ilhom
+    Flexibility (n) – moslashuvchanlik
+    Generosity (n) – saxovatlilik, saxiylik
+    Generous (adj) – saxiy, qo'li ochiq
+    Give something up (phr v) – voz kechmoq, tashlamoq (yomon odatni)
+    Good humour (n) – xushchaqchaqlik, yaxshi kayfiyat
+    Have a good sense of humour (v) – hazil-mutoyibani yaxshi tushunmoq
+    Have lots of/no common sense (v) – sog'lom fikrga ega bo'lmoq / bo'lmaslik
+    Have lots of energy (v) – ko'p energiyaga (g'ayratga) ega bo'lmoq
+    Have organisational skills (v) – tashkilotchilik qobiliyatiga ega bo'lmoq
+    Have physical courage (v) – jismoniy jasoratga ega bo'lmoq
+    Hold somebody up (phr v) – kimnidir ushlab qolmoq (kechiktirmoq)
+    Honesty (n) – halollik, to'g'rilik
+    Idealism (n) – idealizm (g'oyalarga ortiqcha ishonish)
+    Idealistic (adj) – idealistik, hamma narsani mukammal deb biluvchi
+    Intelligence (n) – aql-zakovat, intellekt
+    Intelligent (adj) – aqlli, zehnli
+    Lack self-confidence (v) – o'ziga bo'lgan ishonch yetishmasligi
+    Loyalty (n) – sodiqlik, vafodorlik
+    Mature (adj) – voyaga yetgan, aqlli, yetuk
+    Maturity (n) – yetuklik, balog'at
+    Modest (adj) – kamtar
+    Modesty (n) – kamtarlik
+    Optimism (n) – optimizm, yaxshi niyatlilik
+    Patience (n) – sabr, toqat
+    Pessimism (n) – pessimizm, tushkun kayfiyat
+    Punctual (adj) – vaqtga rioya qiladigan, punktual
+    Punctuality (n) – punktuallik, vaqtga rioya qilish
+    Realism (n) – realizm, voqeilikka to'g'ri qarash
+    Realistic (adj) – realistik, hayotiy
+    Respond to something/somebody (phr v) – javob qaytarmoq, munosabat bildirmoq
+    Search for something (phr v) – biror narsani qidirmoq
+    Self-confidence (n) – o'ziga bo'lgan ishonch
+    Self-confident (adj) – o'ziga ishongan
+    Serious (adj) – jiddiy
+    Seriousness (n) – jiddiylik
+    Show lots of initiative (v) – katta tashabbus ko'rsatmoq
+    Shyness (n) – uyatchanlik
+    Sit at something (phr v) – biror narsaning (masalan, stolning) yonida o'tirmoq
+    Sociability (n) – kirishimlilik, xushmuomalalik
+    Sociable (adj) – kirishimli, elga qo'shiluvchan
+    Stubborn (adj) – qaysar, o'jar
+    Stubbornness (n) – qaysarlik
+    Sympathy (n) – hamdardlik, achinish
+    Take after somebody (phr v) – kimgadir tortmoq (fe'l-atvor yoki tashqi tomondan)
+    Thoughtful (adj) – o'ychan / e'tiborli, g'amxo'r
+    Thoughtfulness (n) – g'amxo'rlik, o'ychanlik
+    Turn into something (phr v) – biror narsaga aylanmoq
+    Work for something/somebody (phr v) – kimdir yoki biror maqsad yo'lida ishlamoq
+    Worry about something (phr v) – biror narsadan xavotirlanmoq
+Unit 7:
+    Act (v) – rol o'ynamoq / harakat qilmoq
+    Actor (n) – aktyor
+    Anybody/anyone (pron) – kimdir, har kim, hech kim
+    Anything (pron) – biror narsa, hamma narsa, hech narsa
+    Anywhere (pron) – qayerdadir, har qayerda, hech qayerda
+    Appear in (v) – (kinoda, sahnada) ko'rinmoq, chiqmoq
+    Art exhibition (n) – san'at ko'rgazmasi
+    Beat (n) – ritm, bit (musobaqadagi/muzikadagi zarb)
+    Bench (n) – skameyka
+    Bicycle rack (n) – velosiped qo'yish joyi (stend)
+    Cartoon (n) – multfilm / karikatura
+    Carve (v) – yog'och yoki toshni o'yib shakl bermoq
+    Choreographer (n) – xoreograf (raqs sahnalashtiruvchi)
+    Chorus (n) – xor, naqarot
+    Classical (adj) – klassik
+    Classical concert (n) – klassik musiqa konserti
+    Classical music (n) – klassik musiqa
+    Compose (v) – musiqa bastalamoq
+    Composer (n) – bastakor
+    Conduct (v) – dirijyorlik qilmoq / boshqarmoq
+    Conductor (n) – dirijyor
+    Country and western (n) – kantri musiqasi (Amerika xalq musiqasi turi)
+    Create (v) – yaratmoq
+    Dance (n) – raqs
+    Dance (v) – raqsga tushmoq
+    Dancer (n) – raqqos, raqqosa
+    Direct (v) – rejissyorlik qilmoq / yo'naltirmoq
+    Director (n) – rejissyor / direktor
+    Drawing (n) – rasm (chizilgan surat)
+    Everybody/everyone (pron) – hamma, har bir kishi
+    Everything (pron) – hamma narsa
+    Everywhere (pron) – hamma joyda
+    Flagpole (n) – flagshtok (bayroq ustuni)
+    Folk (n/adj) – xalq, xalq musiqasi
+    Fountain (n) – favvora
+    Harmony (n) – garmoniya, ohangdoshlik
+    Lamp post (n) – ko'cha chirog'i ustuni
+    Lyrics (n) – qo'shiq matni
+    Magic show (n) – illyuziya (sehrgarlik) shousi
+    Melody (n) – ohang, melodiya
+    Mime (n) – pantomima (imo-ishorali teatr turi)
+    No one/nobody (pron) – hech kim
+    Nothing (pron) – hech narsa
+    Novel (n) – roman (badiiy asar)
+    Novelist (n) – romannavis, yozuvchi
+    Nowhere (pron) – hech qayerda
+    Open-air theatre (n) – ochiq osmon ostidagi teatr
+    Opera singer (n) – opera qo'shiqchisi
+    Paint (v) – rasm chizmoq (bo'yoqlar bilan)
+    Painter (n) – rassom
+    Painting (n) – chizilgan rasm, rassomlik asari
+    Pavement (n) – trotuar, piyodalar yo'lagi
+    Perform (v) – sahna ko'rinishi taqdim etmoq, ijro etmoq
+    Phone box (n) – telefon budkasi
+    Piano recital (n) – fortepiano konserti (yakkaxon ijro)
+    Play (n) – pyesa, teatr tomoshasi
+    Play (v) – o'ynamoq / chalmoq (musiqa asbobini)
+    Playwright (n) – dramaturg (pyesa yozuvchi)
+    Poem (n) – she'r
+    Poet (n) – shoir
+    Pop singer (n) – pop qo'shiqchisi
+    Rhythm (n) – ritm, ohang zarbi
+    Sculptor (n) – haykaltarosh
+    Sculpture (n) – haykal, skulptura
+    Sing (v) – qo'shiq aytmoq
+    Somebody/someone (pron) – kimdir
+    Something (pron) – biror narsa
+    Somewhere (pron) – qayerdadir
+    Speed (n) – tezlik
+    Stop sign (n) – "To'xtash" yo'l belgisi
+    Tempo (n) – temp, tezlik (musiqada)
+    Tune (n) – kuy, ohang
+    TV drama (n) – televizion drama (serial turi)
+    Verse (n) – she'riy satr, kuplet
+    Write (v) – yozmoq
+Unit 8:
+    Accuse (v) – ayblamoq
+    Admit (v) – tan olmoq
+    Advise (v) – maslahat bermoq
+    Agree (v) – rozi bo'lmoq, fikriga qo'shilmoq
+    Apologise (v) – kechirim so'ramoq
+    Ask (v) – so'ramoq
+    Beg (v) – yolvormoq, so'ramoq
+    Bestseller list (n) – eng ko'p sotilgan kitoblar ro'yxati
+    Blame (v) – ayblamoq, aybni ag'darmoq
+    Book contract (n) – kitob nashr qilish shartnomasi
+    Break up (phr v) – ajrashmoq, munosabatlarni tugatmoq
+    Call (n) – qo'ng'iroq
+    Call somebody back (phr v) – kimgadir qayta qo'ng'iroq qilmoq
+    Cell phone (n) – uyali telefon
+    Comic book (n) – komikslar kitobi
+    Contacts list (n) – kontaktlar ro'yxati
+    Cut somebody off (phr v) – aloqani uzib qo'ymoq (gapingni bo'lmoq / liniya uzilishi)
+    Data roaming (n) – internet roumingi
+    Deny (v) – rad etmoq, inkor qilmoq
+    Disable (v) – o'chirib qo'ymoq (funksiyani)
+    Enable (v) – yoqmoq, faollashtirmoq
+    Encourage (v) – ruhlantirmoq, dalda bermoq
+    Feedback (n) – fikr-mulohaza, qayta aloqa
+    Get back to somebody (phr v) – kimgadir keyinroq bog'lanmoq/javob qaytarmoq
+    Get through (to somebody) (phr v) – (telefonda) ulanmoq, bog'lana olmoq
+    Hang up (phr v) – trubkani qo'ymoq (aloqani tugatish)
+    High school (n) – yuqori sinf maktabi (kollej/litsey yoshi)
+    Insist (v) – talab qilmoq, oyoq tirab turib olmoq
+    Leisure time (n) – bo'sh vaqt
+    Loudspeaker (n) – karnay, baland ovoz kuchaytirgich
+    Love story (n) – sevgi hikoyasi
+    Mention (v) – eslatib o'tmoq, ta'kidlamoq
+    Offer (v) – taklif qilmoq
+    Pen name (n) – taxalluz (yozuvchilar uchun)
+    Persuade (v) – ko'ndirmoq, ishontirmoq
+    Pick up (the phone) (phr v) – telefonni ko'tarmoq
+    Pop culture (n) – ommaviy madaniyat (pop madaniyat)
+    Promise (v) – va'da bermoq
+    Propose (v) – taklif kiritmoq / turmush qurishni taklif qilmoq
+    Refuse (v) – rad etmoq, voz kechmoq
+    Remind (v) – eslatmoq
+    Run out of something (phr v) – biror narsasi tugab qolmoq
+    Signal (n) – signal, aloqa sifati
+    Speak up (phr v) – balandroq gapirmoq
+    Suggest (v) – taklif qilmoq (g'oya yoki rejani)
+    Switch something off (phr v) – biror narsani (elektr jihozni) o'chirmoq
+    Tell (v) – aytmoq, gapirib bermoq
+    Thank (v) – rahmat aytmoq, minnatdorchilik bildirmoq
+    Top up (phr v) – hisobni to'ldirmoq (telefon yoki karta hisobini)
+    TV series (n) – teleserial
+    Voicemail (n) – ovozli pochta
+    Warn (v) – ogohlantirmoq
+    Wonder (v) – qiziqmoq, bilishni xohlamoq / hayron qolmoq
+Unit 9:
+    Aircraft (n) – havo kemasi (samolyot, vertolyot)
+    Airport (n) – aeroport
+    Arrivals hall (n) – uchib kelish zali
+    B&B (bed and breakfast) (n) – faqat yotoq va nonushta beradigan arzon mehmonxona
+    Break down (phr v) – buzilib qolmoq (mashina, texnika)
+    Buffet car (n) – vagon-restoran (poyezdda)
+    Bus stop (n) – avtobus bekati
+    Cabin (n) – kayuta (kemada) / kichik yog'och uy
+    Cable car (n) – dor yo'li vagoni (kanat)
+    Campsite (n) – lager qurish joyi (palatkalar uchun)
+    Car park (n) – avtoturargoh
+    Caravan site (n) – tirkama-uylar (g'ildirakli uylar) to'xtash joyi
+    Check-in desk (n) – ro'yxatdan o'tish joyi (aeroportda)
+    Clubbing (n) – tungi klublarga borish (ko'ngilochar faoliyat)
+    Coach (n) – shaharlararo qatnaydigan katta sayohat avtobusi
+    Coach bay (n) – avtobus to'xtash joyi (platformasi)
+    Coach station (n) – avtovokzal
+    Cruise ship (n) – sayohat kemasi (kruiz layneri)
+    Deck (n) – paluba (kemada)
+    Departure gate (n) – uchish/jo'nab ketish eshigi (aeroportda)
+    Ferry (n) – Parom (suv transporti)
+    Filling station (n) – yonilg'i quyish shaxobchasi (ZAPRAVKA)
+    Fishing (n) – baliq o'shlash
+    Hiking (n) – piyoda sayr qilish (tog'da yoki tabiatda)
+    Holiday camp (n) – dam olish lageri
+    Horse riding (n) – ot minish sayri
+    Hostel (n) – hostel (arzon yotoqxona)
+    Hot air balloon (n) – havo shari (uchar shar)
+    Hovercraft (n) – havo yostiqli kema (suvda ham, quruqlikda ham yuradigan)
+    Level crossing (n) – temir yo'l kesishmasi (shlagbaumli joy)
+    Lost property office (n) – yo'qolgan buyumlar idorasi
+    Motorbike (n) – mototsikl
+    Platform (n) – perron, platforma (poyezd to'xtaydigan joy)
+    Port (n) – port, kema bandargohi
+    Scooter (n) – skuter / samokat
+    Scuba diving (n) – akvalang bilan suv ostida suzish
+    Self-catering apartment (n) – oshxonasi bor, o'zi ovqat pishirishga mo'ljallangan kvartira
+    Service station (n) – yo'l bo'yidagi texnik xizmat ko'rsatish va dam olish joyi
+    Sightseeing (n) – diqqatga sazovor joylarni tomosha qilish
+    Skiing (n) – chang'i uchish sporti
+    Sleeper (n) – yotoqli vagon (poyezdda)
+    Taxi rank (n) – taksilar to'xtash joyi (stoyanka)
+    Ticket barrier (n) – chipta tekshirish turniketi
+    Ticket office (n) – chiptaxona (kassa)
+    Train station (n) – temir yo'l vokzali
+    Tram (n) – tramvay
+    Underground (n) – metro
+    Waiting room (n) – kutish zali
+    Yacht (n) – yaxta
 `;
